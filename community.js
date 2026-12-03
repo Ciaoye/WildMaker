@@ -1,0 +1,99 @@
+'use strict';
+const D=window.COMMUNITY,$=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const person=key=>D.people.find(p=>p.key===key);
+const author=key=>{const p=person(key);return p?`<a class="person-link" href="#person/${p.key}">${esc(p.name)}</a>`:''};
+const paragraphs=s=>String(s||'').split(/\n\s*\n/).filter(Boolean).map(x=>`<p>${esc(x).replaceAll('\n','<br>')}</p>`).join('');
+const original=(text,source)=>text?`<section class="original"><h3>本人原话</h3><p class="small">${esc(source||'群内自我介绍 · 截至 12 月 3 日')}</p><div class="quote-text">${paragraphs(text)}</div></section>`:'';
+let limits={people:8,ideas:12,needs:6},filter='全部',overrides={},database;
+const dbReady=new Promise(resolve=>{try{const r=indexedDB.open('husi-local-gallery',1);r.onupgradeneeded=()=>r.result.createObjectStore('covers');r.onsuccess=()=>{database=r.result;const q=database.transaction('covers').objectStore('covers').getAll();q.onsuccess=()=>{for(const row of q.result)overrides[row.key]=row.image;resolve()};q.onerror=()=>resolve()};r.onerror=()=>resolve()}catch{resolve()}});
+function saveCover(key,image){return new Promise((resolve,reject)=>{if(!database){reject(Error('当前浏览器无法保存图片'));return}const tx=database.transaction('covers','readwrite');if(image)tx.objectStore('covers').put({key,image},key);else tx.objectStore('covers').delete(key);tx.oncomplete=()=>{if(image)overrides[key]=image;else delete overrides[key];resolve()};tx.onerror=()=>reject(Error('图片未能保存，请换一张较小的图片'))})}
+const cover=i=>overrides[i.key]||i.images?.[0];
+const symbols=['✳','✺','〰','✧','✹','⌁'];
+function ideaCard(i,n=0){const img=cover(i);return `<article class="gallery-card tone-${n%5}"><a class="idea-open" href="#idea/${i.key}" aria-label="查看灵感：${esc(i.title)}">${img?`<img src="${esc(img)}" alt="${esc(i.title)}的展示图" loading="lazy">`:`<div class="idea-art" aria-hidden="true"><span>${symbols[n%6]}</span><small>${esc(i.category)}</small></div>`}<div class="idea-card-copy"><span class="tag">${esc(i.status)}</span><h3>${esc(i.title)}</h3></div></a><div class="card-author">${author(i.owner)}</div></article>`}
+function profileCard(p,n){return `<article class="profile-card"><a class="profile-open" href="#person/${p.key}"><span class="avatar tone-${n%5}" aria-hidden="true">${esc(Array.from(p.name)[0])}</span><h3>${esc(p.name)}</h3><p>${esc(p.summary)}</p></a></article>`}
+function needCard(w){return `<article class="wish-card"><a href="#need/${w.key}"><span class="wish-symbol" aria-hidden="true">✧</span><h3>${esc(w.title)}</h3></a><div>${author(w.owner)}</div></article>`}
+function renderPeople(){const q=$('#people-search').value.trim().toLowerCase(),rows=D.people.filter(p=>($('#people-all').checked||p.active)&&(p.name+p.summary+p.intro).toLowerCase().includes(q));rows.sort((a,b)=>Number(Boolean(b.intro))-Number(Boolean(a.intro)));$('#people-count').textContent=`${rows.length} 位伙伴`;$('#people-grid').innerHTML=rows.slice(0,limits.people).map(profileCard).join('')||'<p class="empty">暂时没找到，换个词试试。</p>';$('#people-more').hidden=rows.length<=limits.people}
+function renderIdeas(){const q=$('#ideas-search').value.trim().toLowerCase(),rows=D.ideas.filter(i=>(filter==='全部'||filter==='有图'&&cover(i)||i.category===filter)&&(i.title+i.quote+person(i.owner).name).toLowerCase().includes(q));$('#ideas-count').textContent=`${rows.length} 个灵感`;$('#ideas-grid').innerHTML=rows.slice(0,limits.ideas).map(ideaCard).join('')||'<p class="empty">换个词或分类试试。</p>';$('#ideas-more').hidden=rows.length<=limits.ideas}
+function renderNeeds(){const q=$('#needs-search').value.trim().toLowerCase(),rows=D.needs.filter(w=>(w.title+w.quote+person(w.owner).name).toLowerCase().includes(q));$('#needs-count').textContent=`${rows.length} 个愿望与需求`;$('#needs-grid').innerHTML=rows.slice(0,limits.needs).map(needCard).join('')||'<p class="empty">暂时没有找到相关需求。</p>';$('#needs-more').hidden=rows.length<=limits.needs}
+function eventCard(e){return `<article class="event-card"><p class="event-date">${esc(e.date)} <span class="tag">${esc(e.status)}</span></p><a href="#event/${e.key}"><h3>${esc(e.title)}</h3></a><p>${esc(e.text)}</p><p class="small">${esc(e.time)}</p><p>发起人 ${author(e.owner)}</p><a class="text-link" href="#event/${e.key}">查看详情${e.status==='已举办'?'与回放':''}</a></article>`}
+$('#events-grid').innerHTML=D.events.map(eventCard).join('');
+$('#groups-grid').innerHTML=D.groups.map(g=>`<article class="group-card"><div><span class="tag">可以加入</span><h3><a href="#group/${g.key}">${esc(g.title)}</a></h3><p>${esc(g.text)}</p><p>发起人 ${author(g.owner)}</p><a href="#group/${g.key}" class="text-link">查看群二维码与进展</a></div><a href="#group/${g.key}" tabindex="-1" aria-hidden="true"><img src="${esc(g.images[0])}" alt="" loading="lazy"></a></article>`).join('');
+const official=[['12.01','开始自我介绍','互相认识，聊聊最近在做什么。','阶段安排','俏'],['12.03','继续 Idea 和进度展示','想法、草图、截图和半成品，都可以拿出来晒一晒。','阶段安排','俏'],['12.05','不上班怎么赚钱的分享','20:00 · 具体参与方式留意主会场通知。','官方分享','俏'],['12.11','半成品市集','拿过程来共工，收集反馈与建议。具体钟点待公布。','官方活动','路苒'],['12.13','AI Agent & Vibe Coding 分享','具体钟点待公布。','官方分享','俏'],['12.15','摊位报名截止','先提交介绍，占好自己的摊位。','截止节点','俏'],['12.19','正式开摊 Day 1','在线白板摆摊，路演分享你做的东西。','正式市集','俏'],['12.20','正式开摊 Day 2','继续摆摊、交流与交换。','正式市集','']];
+const qiaoye=D.people.find(p=>p.name.includes('俏'));
+$('#official-schedule').innerHTML=official.map(([date,title,desc,type,host])=>`<article class="${date==='12.19'||date==='12.20'?'final-day':''}"><time>${date}</time><div><h3>${title}</h3><p>${desc}</p>${host?`<p class="schedule-host">${host==='俏'?author(qiaoye.key):'<a class="person-link" href="#host-luran">路苒</a>'}</p>`:''}</div><span>${type}</span></article>`).join('');
+function renderHome(){renderPeople();renderIdeas();renderNeeds()}
+for(const name of ['people','ideas','needs']){$(`#${name}-search`).addEventListener('input',()=>{limits[name]=name==='ideas'?12:name==='people'?8:6;({people:renderPeople,ideas:renderIdeas,needs:renderNeeds})[name]()});$(`#${name}-more`).addEventListener('click',()=>{limits[name]+=name==='ideas'?12:name==='people'?12:9;({people:renderPeople,ideas:renderIdeas,needs:renderNeeds})[name]()})}
+$('#people-all').addEventListener('change',()=>{limits.people=8;renderPeople()});
+$('#idea-filters').addEventListener('click',e=>{const b=e.target.closest('button[data-filter]');if(!b)return;filter=b.dataset.filter;limits.ideas=12;for(const btn of $('#idea-filters').querySelectorAll('button'))btn.setAttribute('aria-pressed',String(btn===b));renderIdeas()});
+const imageGallery=images=>(images||[]).length?`<section class="detail-images"><h3>图片与半成品</h3>${images.map(src=>`<a href="${esc(src)}" target="_blank" rel="noopener"><img src="${esc(src)}" alt="成员分享的作品或原始介绍图片" loading="lazy"></a>`).join('')}</section>`:'';
+let previousHome='#people',lastDetail='';
+function route(){
+ const hash=decodeURIComponent(location.hash||'#home'),[type,key]=hash.slice(1).split('/');
+ const detail=['person','idea','need','event','group','topic'].includes(type)||hash==='#host-luran';
+ $('#home-page').hidden=detail;$('#detail-page').hidden=!detail;
+ if(!detail){previousHome=hash;document.title='WildMaker · 胡思乱造大会';if(lastDetail)requestAnimationFrame(()=>document.getElementById(type)?.scrollIntoView());lastDetail='';return}
+ lastDetail=hash;let content='',title='';
+ if(type==='person'){
+  const p=person(key);if(p){title=p.name;const related=D.ideas.filter(i=>i.owner===key),wishes=D.needs.filter(i=>i.owner===key),events=D.events.filter(i=>i.owner===key),groups=D.groups.filter(i=>i.owner===key);
+  content=`<p class="eyebrow">认识这位伙伴</p><h1>${esc(p.name)}</h1><p class="profile-intro">${esc(p.summary)}</p>${p.intro?original(p.intro):'<p class="small">还没有完整自我介绍，先从这些想法和参与认识 TA。</p>'}${imageGallery(p.images)}${related.length?`<h2>TA 的灵感与正在做的事</h2><div class="gallery-grid">${related.map(ideaCard).join('')}</div>`:''}${wishes.length?`<h2>TA 正在寻找</h2><div class="needs-grid">${wishes.map(needCard).join('')}</div>`:''}${events.length?`<h2>TA 发起的活动</h2><div class="event-grid">${events.map(eventCard).join('')}</div>`:''}${groups.length?`<h2>TA 的分会场</h2>${groups.map(g=>`<p><a class="text-link" href="#group/${g.key}">${esc(g.title)}</a></p>`).join('')}`:''}`;
+  }
+ }else if(type==='idea'){
+  const i=D.ideas.find(x=>x.key===key);if(i){title=i.title;const img=cover(i);content=`<p class="eyebrow">灵感庙会 · ${esc(i.category)}</p><h1>${esc(i.title)}</h1><p class="detail-byline">${author(i.owner)} <span class="tag">${esc(i.status)}</span></p>${img?`<img class="detail-cover" src="${esc(img)}" alt="${esc(i.title)}展示图">`:''}<div class="cover-tools"><label class="file-button">${img?'更换展示图':'添加展示图'}<input type="file" id="cover-upload" accept="image/png,image/jpeg,image/webp" data-key="${i.key}"></label>${overrides[key]?'<button id="restore-cover" class="small-button">恢复原图</button>':''}<span id="cover-status" class="small" role="status">修改仅保存在本机浏览器。</span></div>${i.note?`<p class="editor-note">${esc(i.note)}</p>`:''}${original(i.quote,i.source)}${i.progress?`<h3>半成品进展 · 12 月 2 日</h3>${i.progress.map(p=>`<p>${author(i.owner)}：“${esc(p.text).replaceAll('\n','<br>')}”</p>`).join('')}`:''}${imageGallery(i.images)}<p class="detail-tail">想和 TA 继续聊？先看看 ${author(i.owner)} 的人物页，再到主会场按昵称找到 TA。</p>`}
+ }else if(type==='topic'){
+ const t=D.topics.find(x=>x.key===key);if(t){title=t.title;content=`<p class="eyebrow">飘过的话题 · 群聊原文</p><h1>${esc(t.title)}</h1><p class="editor-note">整理摘要：${esc(t.summary)}</p><div class="topic-conversation">${t.messages.map(m=>`<article class="chat-message"><p class="chat-meta">${author(m.owner)} <time>${esc(m.time)}</time></p>${paragraphs(m.text)}${m.images.map(src=>`<a href="${esc(src)}" target="_blank" rel="noopener"><img src="${esc(src)}" alt="这段交流中的原始配图" loading="lazy"></a>`).join('')}${m.links.map((url,n)=>`<a class="text-link resource-link" href="${esc(url)}" target="_blank" rel="noopener">打开原消息中的资源${m.links.length>1?' '+(n+1):''} ↗</a>`).join('')}</article>`).join('')}</div><p class="small">群聊记录截至 12 月 3 日 13:30。保留当时的个人说法和交流过程。</p>`}
+ }else if(type==='need'){
+ const w=D.needs.find(x=>x.key===key);if(w){title=w.title;content=`<p class="eyebrow">大家的需求</p><h1>${esc(w.title)}</h1><p>${author(w.owner)} 正在寻找</p>${original(w.quote,w.source)}<p class="detail-tail">如果你可以提供支持，欢迎在主会场按昵称回应 ${author(w.owner)}。</p>`}
+ }else if(type==='event'){
+ const e=D.events.find(x=>x.key===key);if(e){title=e.title;content=`<p class="eyebrow">大家发起的活动</p><h1>${esc(e.title)}</h1><p class="detail-byline">${author(e.owner)} <span class="tag">${e.status}</span></p><p class="event-date">${e.date} · ${e.time}</p><p>${esc(e.text)}</p>${original(e.quote,e.status==='待定'?'飞书活动介绍':'群内分享想法')}<a class="button outline" href="${esc(e.link)}" target="_blank" rel="noopener">${e.linkLabel}</a>${e.status==='待定'?'<p class="small">已填表占位，正式参与方式等待发起人在主会场接龙公布。</p>':'<p class="small">回放为群内提供的原链接，可能需要访问权限。</p>'}`}
+ }else if(type==='group'){
+ const g=D.groups.find(x=>x.key===key);if(g){title=g.title;const eyes=D.people.find(p=>p.name==='眼睛💧');content=`<p class="eyebrow">胡思乱造大会🎠 · 可加入的群聊</p><h1>${g.title}</h1><p>发起人 ${author(g.owner)}</p><p>${g.text}</p><p>${author(g.owner)}在 12 月 3 日更新：${author(eyes.key)}已经做出一个表情包，还在攻克技术问题。</p>${imageGallery(g.images)}<p>${g.note}</p><h3>分会场约定</h3><p>群名带“胡思乱造大会🎠”，可以邀请非大会参与者，记得在主会场更新进度。具体群内规则请入群后查看群公告。</p>`}
+ }else{title='路苒';content='<p class="eyebrow">官方活动发起人</p><h1>路苒</h1><p>发起 12 月 11 日的半成品市集，一起共工、展示过程、收集反馈。</p><p class="small">暂未收录完整自我介绍。</p><a class="text-link" href="#calendar">查看官方日程</a>'}
+ if(!content){title='暂时没有找到';content='<h1>暂时没有找到这个内容</h1><p>回到首页，再逛逛吧。</p>'}
+ $('#detail-page').innerHTML=`<button class="back-link" id="back-detail">返回上一页</button>${content}`;document.title=title+' · WildMaker';window.scrollTo({top:0,behavior:'instant'});$('#detail-page').focus({preventScroll:true});
+ $('#back-detail').addEventListener('click',()=>{if(history.state?.community)history.back();else location.hash=previousHome});
+ const upload=$('#cover-upload');if(upload)upload.addEventListener('change',async()=>{const file=upload.files[0];if(!file)return;if(!['image/png','image/jpeg','image/webp'].includes(file.type)){$('#cover-status').textContent='请选择 PNG、JPG 或 WebP 图片。';return}if(file.size>8*1024*1024){$('#cover-status').textContent='图片大于 8 MB，请换一张较小的图片。';return}try{const data=await new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(file)});await saveCover(key,data);renderIdeas();route();$('#cover-status').textContent='已保存在本机浏览器，刷新后仍会保留。'}catch(e){$('#cover-status').textContent=e.message||'保存失败，请重试。'}});
+ $('#restore-cover')?.addEventListener('click',async()=>{try{await saveCover(key,null);renderIdeas();route()}catch(e){$('#cover-status').textContent=e.message}});
+}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&/^#(person|idea|need|event|group|topic)\//.test(a.getAttribute('href'))){e.preventDefault();history.pushState({community:true},'',a.getAttribute('href'));route()}});
+window.addEventListener('hashchange',route);window.addEventListener('popstate',route);
+renderHome();route();dbReady.then(()=>{renderIdeas();if(location.hash.startsWith('#idea/'))route()});
+
+let topicPinned=false;
+const topicCloud=$('#topic-cloud');
+topicCloud.innerHTML=D.topics.map((t,n)=>`<button class="topic-bubble bubble-${n%3}" data-topic="${t.key}" style="--delay:-${n*2.7}s;--duration:${16+n%4*3}s;--alpha:${[.88,.6,.78,.66,.94,.72,.85,.62,.8][n%9]};--tilt:${[-5,3,-2,4,-3,2,-4,3,0][n%9]}deg" aria-pressed="false">${esc(t.title)}</button>`).join('');
+function previewTopic(button){const t=D.topics.find(t=>t.key===button.dataset.topic);for(const b of topicCloud.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b===button));$('#topic-preview').innerHTML=`<h3>${esc(t.title)}</h3><p>${esc(t.summary)}</p><a class="text-link" href="#topic/${t.key}">走进这段聊天 ↗</a>`}
+for(const b of topicCloud.querySelectorAll('button')){b.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&!topicPinned)previewTopic(b)});b.addEventListener('focus',()=>previewTopic(b));b.addEventListener('click',()=>{topicPinned=true;previewTopic(b)})}
+
+// Pack measured labels from the centre out on a golden-angle spiral.
+// Extra bounds cover rotation, float travel, and focus outlines.
+let cloudWidth=0;
+function layoutTopicCloud(){
+ const width=topicCloud.clientWidth;if(!width)return;
+ cloudWidth=width;
+ for(const el of topicCloud.querySelectorAll('button')){el.style.width='auto';el.style.left='0px';el.style.top='0px'}
+ const labels=[...topicCloud.querySelectorAll('button')].map((el,index)=>({el,index,w:el.offsetWidth+9,h:el.offsetHeight+12})).sort((a,b)=>b.w*b.h-a.w*a.h);
+ const placed=[],edge=18;
+ for(const label of labels){
+  let best=null,bestScore=Infinity;
+  for(let step=0;step<18000;step++){
+   const angle=step*2.3999632297+label.index*.37,radius=3*Math.sqrt(step);
+   const x=width/2-45+Math.cos(angle)*radius-label.w/2,y=Math.sin(angle)*radius*.82-label.h/2;
+   if(x<edge||x+label.w>width-edge)continue;
+   if(placed.some(p=>x<p.x+p.w+3&&x+label.w+3>p.x&&y<p.y+p.h+3&&y+label.h+3>p.y))continue;
+   const candidate={...label,x,y},all=[...placed,candidate];
+   const spanW=Math.max(...all.map(p=>p.x+p.w))-Math.min(...all.map(p=>p.x));
+   const spanH=Math.max(...all.map(p=>p.y+p.h))-Math.min(...all.map(p=>p.y));
+   const score=spanW*spanH+spanH*spanH*1.5+radius*radius*.08;
+   if(score<bestScore){best=candidate;bestScore=score}
+  }
+  if(best)placed.push(best);
+ }
+ const minY=Math.min(...placed.map(p=>p.y)),maxY=Math.max(...placed.map(p=>p.y+p.h));
+ const minX=Math.min(...placed.map(p=>p.x)),maxX=Math.max(...placed.map(p=>p.x+p.w)),shiftX=(width-minX-maxX)/2;
+ for(const p of placed){p.el.style.width=(p.w-6)+'px';p.el.style.left=(p.x+shiftX+6)+'px';p.el.style.top=(p.y-minY+27)+'px'}
+ topicCloud.style.height=(maxY-minY+48)+'px';
+}
+new ResizeObserver(()=>{if(topicCloud.clientWidth&&topicCloud.clientWidth!==cloudWidth)layoutTopicCloud()}).observe(topicCloud);
+document.fonts.ready.then(layoutTopicCloud);
+layoutTopicCloud();
