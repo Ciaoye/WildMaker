@@ -4,74 +4,92 @@ window.COMMUNITY = {
     {
       "key": "p001",
       "name": "笑'「🎐」",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p002",
       "name": "CooLingᝰ",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p003",
       "name": "Q",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p004",
       "name": "澹宁 Kate Chen",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p005",
       "name": "DH",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p006",
       "name": "东城高且长",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p007",
       "name": "时光若刻",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p008",
       "name": "小新Ceci",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p009",
       "name": "何嘉 🐟",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p010",
@@ -79,7 +97,18 @@ window.COMMUNITY = {
       "summary": "在上海做玩耍实验室，探索自由共舞、自由书写与学习。",
       "intro": "【怎么称呼】乔安\n\n【最近在什么地方】常驻上海，在上海生活18年了，最近两年突然爱上上海，非常爱\n\n【快速了解你的一些词】\n汇总起来是三个词：玩耍·学习·爱\n我在做玩耍倡导、玩耍科学、玩耍田野的工作，叫玩耍实验室，通过玩释放潜能拓展边界\n\n对玩耍的探索开始于2019年，我成为妈妈，开了一个以自由玩耍为基础的幼儿园（学习），一路走到现在，儿童及成人的玩耍，都是认知改变得以发生的最为重要的媒介\n\n最近觉得，一切学习的过程就是体验爱的过程，它曼妙无比\n\n【最近在做什么】\n学习和实践一个以写作为基础的商业发展课程，每天花时间写作，从而推介自己的产品和发展自己的产品，有神奇的效果，每天写作上瘾\n在交付一个以自由共舞和自由书写结合的产品，并打算把它做成一个长期的项目。我想开发一个网站，来优化产品使用体验\n有一些常规玩耍活动，去江边行走速写、在家里约朋友边讲故事边吃午饭、刚入门了攀岩很喜欢想再去\n\n【可提供的技能/资源】\n- 我家里是一个玩耍游乐场，可以来我家里捏陶泥、做缝纫、画画、做饭、种花、看电影、看书、跳舞，如果来上海就来玩呀\n- 如果你有孩子或者你想要孩子（这个群里有孩子的人是不是不多），我可以提供养育咨询，如何给孩子提供成长支持\n- 我曾经在上海装修了一套房子，与独立设计师合作，创造了很美妙的体验，我可以提供“从业主的角度如何把装修当作玩耍而不翻车”的咨询\n- 来上海找我玩/玩耍建议\n- 线上/线下教你跳自由共舞\n\n【我想要什么支持/资源】\n- 我想推广我的2027年度课程“自由共舞+自由书写”，想要找合作做推广\n- 我想在十二月内vibe coding开发网站，如果有课程/分享/想一起做可以找我\n\n【在这两周想做什么】\n- 写作\n- 开发网站",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "乔安：我想把我的装修过程写成一个课程，并通过写作的方式把它卖出去",
+          "source": "群内想法接龙 · A16"
+        },
+        {
+          "text": "乔安：我发起了一个线上的跳舞书写教练营，我想在这里带大家体验，学费可以用一个真诚的用户反馈换",
+          "source": "群内想法接龙 · A17"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p011",
@@ -87,7 +116,14 @@ window.COMMUNITY = {
       "summary": "正在想做：把自己的画变成产品。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "先先 给家里画了幅挂画，重新点燃了对画画的热情，但画完又没啥热情开启新的一幅了，想看看摆摊能不能成为我的动力多画几幅，也想看看我的画可以变成什么样的产品形态被大家享用，能不能赚钱，能不能继续享受画画同时赚钱",
+          "source": "群内想法接龙 · A08"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p012",
@@ -95,39 +131,54 @@ window.COMMUNITY = {
       "summary": "正在想做：年终回顾线上工作坊。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "Hana 想办一个年终回顾的线上工作坊",
+          "source": "群内想法接龙 · A03"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p013",
       "name": "敲敲可爱光",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p014",
       "name": "茅茅(微信回复慢)",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p015",
       "name": "Creator",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p016",
       "name": "树懒",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p017",
@@ -135,15 +186,36 @@ window.COMMUNITY = {
       "summary": "发起胡思乱造大会，一起探索创造性工作、AI 和多元生计。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "俏也 我应该会做几次主题性的分享！快乐搞钱/创造性工作/一些 AI 相关，会在深圳线下同步，然后有一些可以是对外的",
+          "source": "群内想法接龙 · A01"
+        },
+        {
+          "text": "俏也 做一个大家交流想法的活动～希望有人可以带一起自习。希望听到一些神奇的职业或者技能分享",
+          "source": "群内想法接龙 · A02"
+        },
+        {
+          "text": "俏也 想了一些想拉其他人做的东西！然后在深圳也想了一串想做的！晚点发发",
+          "source": "群内想法接龙 · A10"
+        },
+        {
+          "text": "俏也 在 12/13 的时候做半成品游行。",
+          "source": "群内想法接龙 · H01"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p018",
       "name": "Eileen😇",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p019",
@@ -151,31 +223,44 @@ window.COMMUNITY = {
       "summary": "正在想做：一支黑笔，每天画一张卡纸。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "北斗星 想发起用一支黑笔每天画一张小卡纸用各种画法记录当日的活动，邀请每个想画画又觉得自己“不会画画”或者“没有机会画画”的伙伴一起画",
+          "source": "群内想法接龙 · A20"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p020",
       "name": "🥰😝野妹的星球",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p021",
       "name": "悠洋Youyang",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p022",
       "name": "伊然",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p023",
@@ -183,15 +268,24 @@ window.COMMUNITY = {
       "summary": "正在想做：带领一次线上工作坊。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "小星~✨ 想带领线上工作坊，但目前还没太清楚摆摊的形式，是大家在固定的时间段摆自己的摊位吗？",
+          "source": "群内想法接龙 · A06"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p024",
       "name": "Icarus.Demian.",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p025",
@@ -199,15 +293,19 @@ window.COMMUNITY = {
       "summary": "野生画画人，在越南旅行画画，也在线上带大家一起画丑画。",
       "intro": "哈喽，大家好，我是瓶子，是个野生画画人。 最近这个月在越南，路上画了好多画， 看到俏也组的局，就想来一起摆摊耍～\n我也在线上教野生创作，带大家一起画丑画[偷笑] 也可以摆摊弄一个线上体验工作坊是不是！",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": true
     },
     {
       "key": "p026",
       "name": "兵玛曲措",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p027",
@@ -215,7 +313,14 @@ window.COMMUNITY = {
       "summary": "正在想做：好玩的互动链接、小游戏和网页。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "Shan大杉（成人版） 想学coding，做点好玩的互动链接，小游戏，网页",
+          "source": "群内想法接龙 · A26"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p028",
@@ -223,15 +328,32 @@ window.COMMUNITY = {
       "summary": "正在想做：一起实践可持续生活。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "眼睛💧  一、最近想分享日常生活中的小tips：1.如何顺畅的拉屎（严重便秘者还是建议去就医啦）2.如何趣味记忆英文单词的小方法（感觉任何一门外语都通用的）3.最近买到的一个好物分享。【这些分享可能会很简短，也可能会从中延伸很多其他部分的分享】",
+          "source": "群内想法接龙 · A21"
+        },
+        {
+          "text": "二、想学会自己做衣服，请教会的伙伴，最近卡在制版上以及还有很多有的没的的问题，发现越看教程要学的东西越多。\n\n三、想要寻找一个社群：主要是践行长期可持续的生活方式。（由我来招募创建也可以）。群里可以分享生活小妙招，比如说一些环保tips，一些二次改造的，废物利用的，一些自制的小东西或者家具的一些修理方法等",
+          "source": "群内想法接龙 · A22"
+        },
+        {
+          "text": "眼睛💧 \n许愿一个社群：主要践行长期可持续的生活方式。\n群里可以分享生活小妙招，比如说一些环保tips，一些二次改造的，废物利用的，一些自制的小东西或者家具的一些修理方法等等\nps：（如果没有的话我来招募创建也行，那就要许愿志同道合的伙伴啦）",
+          "source": "群内想法接龙 · A37"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p029",
       "name": "关尔",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p030",
@@ -239,15 +361,19 @@ window.COMMUNITY = {
       "summary": "自称君君，在北京低成本旅居，想把生活经验变成可以提供的服务。",
       "intro": "君君\n暂住北京\n\n【快速了解你的一些词】\n\n在北京低成本旅居\n微信阅读时长900h\n减重20斤，科学吃饭和运动\n探索各种省钱和赚钱方式\n教培独立老师\n\n【可提供的技能/资源】\n1.上门喂猫沟通话术，怎么判断是否接单，和小猫相处技巧\n2.出国基础口语陪练（英语提升相关）\n3.定制化攒钱/省钱攻略/监督\n4.定制化减脂餐/运动计划/监督\n5.0基础尝试蛙泳/自由泳/体验潜/冲浪/滑翔伞的经验\n6.生活规律运动（羽毛球，慢跑，健身）如何坚持，在不同的身体状态适合的运动\n7.拖延，焦虑，注意力分散的改善方法和倾听\n8.阅读习惯的培养/组织读书会\n\n【我想要什么支持/资源】\n\n不太清楚这些经验分享或者监督陪伴的服务怎么定价，是否有市场，如何形成自己的体系\n\n【在这两周想做什么】\n\n做出点能卖出去的东西，旁观大家正在做的，攒一攒经验",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": true
     },
     {
       "key": "p031",
       "name": "映川🎋Donna🎨🦋🌕",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p032",
@@ -255,15 +381,24 @@ window.COMMUNITY = {
       "summary": "正在想做：行动推进助力器。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "Trady 行动推进助力器，一个小时左右的工作坊。通过拆分最小步骤、具像化焦虑/恐惧等方式，让大家可以直面拖延了好久、迟迟行动不了的项目，并且做出实际的行动。",
+          "source": "群内想法接龙 · A29"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p033",
       "name": "椰壳kyra🐘（回复慢",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p034",
@@ -271,31 +406,53 @@ window.COMMUNITY = {
       "summary": "正在想做：七周彩虹阅读计划。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "蓝月雅集-徐素洁 使用彩虹卡发起彩虹阅读计划，7个周7种卡片的颜色，每周工作日读5天书，另外两天做玛雅解读以及串珍珠",
+          "source": "群内想法接龙 · A11"
+        },
+        {
+          "text": "蓝月雅集-徐素洁 收集大家读书的声音放在电台，包括每个人的专属肯定句，每个人一首诗，每个人一封写给未来或过去的信",
+          "source": "群内想法接龙 · A12"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p035",
       "name": "南璇",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p036",
       "name": "Cathy倩倩",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p037",
       "name": "Fountainhead（21:00后闭关版）",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "分享了想法与计划，点开看看。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "Fountainhead 想在12.5的晚上做第一次半成品市集！先看看大家都有什么，如果是想法还在半成品阶段的朋友或许可以一起工，收集一些想法和建议来促工！",
+          "source": "群内想法接龙 · A09"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p038",
@@ -303,15 +460,24 @@ window.COMMUNITY = {
       "summary": "喜欢长期陪伴，在整理人生故事与线上赚钱的分享。",
       "intro": "【怎么称呼】月升\n【最近在什么地方】南昌，12号要去杭州玩\n【快速了解你的一些词】\n～诚实，善良，勇敢，无私，这四个词是我想刻在墓志铭上的。\n～不擅长快速分析快速判断，擅长并喜欢长期陪伴\n～慢热的enfp\n～没在工作，不想工作，懒得工作，想做自己喜欢的事情。在玩乐中创造价值\n～大部分时间能量挺高，但有时能量低，需要一个人待着\n【最近在做什么】\n看书，陪伴爸妈，整理我的人生故事和“200粉丝如何线上赚钱”分享\n【可提供的技能/资源】\n1～人生故事分享会。朋友们都觉得我的人生很精彩，实际上一波三折，起起落落落落落落。我人生最低谷的时候想到过很多次死亡，我是怎么恢复了对生活的热情并获得了直面困难的能力和勇气。\n2～Switch租赁试玩。全程不用花钱，但需要付点游戏押金，平台会退还。\n3～“200粉丝如何线上赚钱”分享\n4～体验陪伴倾听1小时（需约时间）\n5～不带目的如何找到自己喜欢的运动～对谈\n【我想要什么支持/资源】\n1.想要一个好用的小音响，做一个出现就自带BGM的女人\n2.想会分析的人帮我分析各种人生问题（一般来说不是那种很沉重的），或者一起讨论也可以\n【在这两周想做什么】\n分享自己对我来说不是难事，我想更多主动了解别人。期待认识你萌（们）🥴。",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "月升\n1.陪伴倾听1小时\n2.摆摊经验分享（第一次摆摊，二线城市老旧商圈，半天收入150，无摊位成本）\n3.Switch试玩两个月，帮租卡带，全程不需要花钱，只需要付游戏押金，归还后平台会退还（可约27年4月以后）\n4.线上赚钱分享（之前小红书200粉  做陪伴倾听300一小时出了15单\n感兴趣扣数字，免费，需约时间",
+          "source": "群内想法接龙 · B07"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p039",
       "name": "东耳",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p040",
@@ -319,23 +485,38 @@ window.COMMUNITY = {
       "summary": "自称小Ja，住在成都，想和大家一起开口说英语、做好吃的家常菜。",
       "intro": "【怎么称呼】Jaclyn杰克琳/小Ja\n【最近在什么地方】成都\n【快速了解你的一些词】\nGap中 喜欢写书法\n英语口语学习者\n喜欢做菜 喜欢一次性打扫整理东西 烘焙初学者 Enfj\n喜欢帮助朋友面对一些心理小问题给予倾听和个人分析（非很专业只是朋友每次听完一些胡乱分析都能戳在她的点上）\n【最近在做什么】\n1. 努力实现做有营养的三餐\n2.正在把自己所学到的口语产出出去，我的口语水平没有那么好，但是我觉得能够在这个过程中边产出边改，不一定要有很好的口语才可以产出\n3.时不时录一个记录自己心理活动的视频口播\n【可提供的技能/资源】\n1.可以分享自己在学习中速度是比较慢的心路历程的一种心态，接纳自己➕前进\n2.很擅长自我激励，喜欢和自己自言自语，夸自己\n3.英语口语（没有那么好，但是我觉得依然是我自己的一个特色，我觉得我说英语起来很有能量）\n4.做菜经验分享\n【我想要什么支持/资源】\n1.学习搞钱！\n2.也想了解AI的一些方面的学习，帮助创造\n3.也想了解大家gap中的经历，个人成长心路历程\n4.去了解如果不带着很强一种目的性下，如何真正的慢慢的去形成一个运动的习惯\n【在这两周想做什么】\n有两个想法想试试，努力完成两个🥹\n1. 开口英语陪伴局：适合有四级基础、不敢开口说英语的伙伴。我口语也不是大神，陪大家轻松聊天，卡壳也没关系，一起摸索开口的办法，产出话题包或者卡片，征集后续继续参与的伙伴\n2. 小白好吃共创厨房：面向厨艺新手，不追求精致，主打好上手、不容易翻车。一起分享菜谱、做菜窍门和翻车经验，打卡试菜，共创一份新手友好菜单",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "小Ja Jaclyn 不是非常优秀的英语口语，想帮助陪伴一些人（就是基础不是非常好，可能就是4级的水平，没有想去说点啥，没有那样环境的感觉）一起开口去说英语 有点相当于成人英语课程 那又不是，相当于我们一起去探索一个合适的路径让大家开口去说英语口语，粗糙不完美的说开始，而不是从精致的开始",
+          "source": "群内想法接龙 · A31"
+        },
+        {
+          "text": "小Ja Jaclyn 我自己本人对做菜很有兴趣，平常都是自己做菜，想要发起一个能够去分享自己做菜的一些小tips，大家去分享一些小窍门分享，怎么做一些肉菜或者素菜更好吃，想听到中西结合菜的一些做法（不精致但好吃）！是一个厨艺小白都能参与进去的一种讨论",
+          "source": "群内想法接龙 · A32"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p041",
       "name": "CZ",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p042",
       "name": "jiang",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p043",
@@ -343,15 +524,24 @@ window.COMMUNITY = {
       "summary": "定居深圳，做艺术策展、线下沙龙与写作，寻找一起读书写作看展的朋友。",
       "intro": "【怎么称呼】小熊\n【最近在什么地方】定居深圳\n\n【快速了解你的一些词】\n五岁女孩妈妈\n有个线上24H美好生活馆\n有个线下生命力俱乐部\n艺术策展人\n偶尔做咨询和收藏\n兼职作家\n\n【最近在做什么】\n- 在经营线上社群\n- 在学习MBST和艺术教练\n- 有计划带孩子去旅行\n\n【可提供的技能/资源】\n在深圳做了401场线下活动沙龙，可以提供深圳线下场地和活动方案\n\n可以提供全国200+以上的可以投稿的优质平台，同时拆解平台调性，帮助改稿，增加采稿率，赚稿费\n\n深圳核心市区有自己的房子，有一个房间是个上下铺，目前是空置，可以提供短期的城市换住需求\n\n【我想要什么支持/资源】\n可以一起读书写作看展的朋友\n在深圳可以提供场地【图书馆和私人场地都可以供选择】\n\n\n【在这两周想做什么】——这两周把这一年落下的书和写作计划都完成，其他的暂时没想到什么",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "小熊梦想家\n 1.我有个兴趣社群是我线下带大家看展，我在想有没有可能线上带大家看？还有怎么把看展和艺术教练一起结合起来？\n2.我有个女性私域全球社群电商，我想我是不是可以怎么去帮助更多女性【尤其是主业以外想找第二副业的】拓展生命体验，同时还可以看到自己更多的可能性！",
+          "source": "群内想法接龙 · A19"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p044",
       "name": "洛延",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p045",
@@ -359,31 +549,39 @@ window.COMMUNITY = {
       "summary": "在大理做一人一故事剧团的排练演出，正在开发全国小程序。",
       "intro": "【怎么称呼】虹\n【最近在什么地方】云南大理\n\n【快速了解你的一些词】\n八岁男孩的妈妈 在大理和线上做一人一故事剧团的排练和演出 喜欢到处旅行 \n\n【最近在做什么】\n- 在做一个一人一故事的全国小程序\n- 在学习费登奎斯动中觉察和BMC\n- 计划带着孩子从老挝去马来西亚旅行\n\n【可提供的技能/资源】\n即兴戏剧的游戏，活动，排练，演出\n小程序设计，上线的流程\n云南，东南亚旅行线路设计，各种小众运动（皮筏艇，腰旗橄榄球）的赛事和体验；还有小众的旅游地推荐和内容规划\n大理的房子十二月底空置，哈哈，可以提供住宿（前提是保持干净整洁和尽量别带人回家）\n\n【我想要什么支持/资源】\n一起有行动力做事情的伙伴\n可以在路上一起玩的朋友\n对于小程序备案有经验的伙伴\n喜欢和感兴趣一人一故事的朋友\n愿意一起做一些短视频和纪录的伙伴\n在大理提供排练场地\n\n\n【在这两周想做什么】——这两周特别忙/有线上，线下的排练，演出；还有孩子的活动，以及明天要开始参加工作坊，所以这两周希望可以平衡和从容些",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": true
     },
     {
       "key": "p046",
       "name": "Shortshort",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p047",
       "name": "尚尚 Rolanda",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p048",
       "name": "叶雪怡Cathie",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p049",
@@ -391,63 +589,84 @@ window.COMMUNITY = {
       "summary": "正在想做：钩织小玩意、咨询与沉默团体。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "孙丽曼  我既有手工钩织的各种奇怪小玩意要摆摊，也有心理咨询的服务要摆摊出售，同时也有互换技能来交换，也有一种奇葩团体想组织，比如专注的沉默团体，不需要说话但又很专注不说话的团体",
+          "source": "群内想法接龙 · A14"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p050",
       "name": "郭彦辰",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p051",
       "name": "dweller 栖居小助手",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p052",
       "name": "棪湫酉",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p053",
       "name": "shing",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p054",
       "name": "禾木",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p055",
       "name": "慧媛🌈",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p056",
       "name": "大咖啡",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p057",
@@ -455,23 +674,34 @@ window.COMMUNITY = {
       "summary": "正在想做：健康饮食与无痛行动陪伴。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "拾月出 \n①健康饮食分享会，谢谢上一个小伙伴的分享，我今年在这方面也研究了，了解了一些知识，有一些实践经验，可以分享\n②无痛行动设计陪伴营（看见自己），这是源于我的内在探索经历和教练学习实践\n③爱自己行动实践，通过看见自己，真的获得爱自己的源源不断动力，也源于内在探索和教练经验啦",
+          "source": "群内想法接龙 · A33"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p058",
       "name": "新源",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p059",
       "name": "Billie ᯤ⁵ᴳ",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p060",
@@ -479,15 +709,19 @@ window.COMMUNITY = {
       "summary": "想把自己的经验整理成 SOP、话术模板和定制方案。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p061",
       "name": "阿广",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p062",
@@ -495,7 +729,14 @@ window.COMMUNITY = {
       "summary": "正在想做：专属表情包和个人主页。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "错误乱码 帮做专属表情包，和个人主页。",
+          "source": "群内想法接龙 · A04"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p063",
@@ -503,31 +744,44 @@ window.COMMUNITY = {
       "summary": "正在想做：聊聊金钱，也做一次年度回顾。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "灯灯（Lovers） 想发起一个谈论金钱的团体（希望有读书、金钱冥想练习、线上交流分享的环节）；想做一个“通过年度回顾梳理自己、表达介绍自己”的活动（七日营）",
+          "source": "群内想法接龙 · A15"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p064",
       "name": "Matrix",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p065",
       "name": "大草",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p066",
       "name": "sun fan",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p067",
@@ -535,23 +789,29 @@ window.COMMUNITY = {
       "summary": "在上海做内容创作与社群运营，探索 AI 内容创作和 app 开发。",
       "intro": "Spring\n上海\n\n关键词\n情绪敏感 自我察觉\n思维活跃 创造力idea多多\nAI+人 生产力double！\n\n最近在做什么：\n生活：健身阅读好好吃饭睡觉\n工作：内容创作 社群运营\n\n【可提供的技能/资源】\n图文写作/社群运营/新手健身/活动设计\n【我想要什么支持/资源】\n认识志同道合的新朋友\n\n最近在做什么\nAI 内容创作以及开发一个app",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": true
     },
     {
       "key": "p068",
       "name": "猫咪",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p069",
       "name": "嘟灵Hermione",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p070",
@@ -559,15 +819,24 @@ window.COMMUNITY = {
       "summary": "喜欢自由涂鸦、手工、合唱和舞蹈，也为合唱团做了小程序。",
       "intro": "大家好，我是籽菌，是一个双相亲历者，也是自倡导组织双相躁郁世界的核心志愿者。\n\n我参加过很多精神健康主题的展览，形式包括漫画，插画，手工装置，动画等等。很早很早就对表达性艺术治疗感兴趣，实践了几百幅的自由涂鸦。\n\n我还蛮喜欢手工的，明年春节前后会带一个线上的手工打卡社群。\n\n我还从小学声乐，现在也在合唱团。会给一些诗歌进行一些自由吟唱的作曲，当然我也写过歌词和一些小诗。\n\n同时，今年开始学跳舞，以前在学校是上健美操的体育课，后来跳广场舞，现在的话就是啥舞都跳，比如摇摆舞，还在学钢管舞、古典舞、爵士等等。",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "菜籽菌 我想做一个很简单的便签日程+done list小工具，但我最近忙还没开始做。然后我后面想做插画和手工的自媒体橱窗和定制，我想要一些如何提高时薪和客单价的经验。我可能还会带一些艺术疗愈性质的活动，想找有类似经验的伙伴",
+          "source": "群内想法接龙 · B02"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p071",
       "name": "元气荔枝（10 点关灯版",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p072",
@@ -575,23 +844,29 @@ window.COMMUNITY = {
       "summary": "做过人物访谈、纪录片与内容制作，正在探索自由赚钱和个人事业教练。",
       "intro": "【怎么称呼】青\n【最近在什么地方】台州\n\n【快速了解你的一些词】\n-ENFP， 理转文， 辞掉编制教师后，4个月从生物科学跨考到新闻学。\n-毕业后在媒体工作，做了10年电视台中英文企业家访谈节目，卫视播出的商业史纪录片的导演和执行制片人。\n-头部互联网公司做过高级内容制人，跟名人合作的知识付费类的音频课程和播客节目。\n-对心理学感兴趣， 自己花钱考了一个培训证书， 但是没拿去做倾听师之类副业赚钱。 \n-一个真诚、善良且热爱自由的人\n- 共情力很强，大家都喜欢跟我聊天\n\n【最近在做什么】\n- 做自己的自媒体，想做一个采访自由赚钱的人的视频节目\n- 持续探索自由赚钱这个事，研究怎么把自己喜欢的、擅长的事变成一个赚钱的事\n-转型做个人事业教练\n\n【可提供的技能/资源】\n-人物采访、知识付费课程、播客、纪录片制作等内容制作相关吧\n\n【我想要什么支持/资源】\n-想学习怎么做工作坊。\n-怎么破除搞钱羞耻感。\n-社群、小红书、公众号引流1V1咨询怎么做？\n-认识有趣的人 \n\n【在这两周想做什么】\n- 想做个如何破除搞钱羞耻的讨论会 \n- 还不知道，看看大家的聊天得到一些灵感再决定",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": true
     },
     {
       "key": "p073",
       "name": "西兰花公主",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p074",
       "name": "晨照",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p075",
@@ -599,15 +874,24 @@ window.COMMUNITY = {
       "summary": "在杭州良渚村漂，策划村里活动、做电子书游戏，也想和大家好好吃饭。",
       "intro": "【怎么称呼】小光\n【最近在什么地方】杭州良渚\n\n【快速了解你的一些词】\n村漂中 喜欢参加和组织活动 喜欢和好玩有趣的人类deeptalk  喜欢毛茸茸 有很多恐惧但还在行动的人类 建立自己的生活秩序\n\n【最近在做什么】\n1.村漂生活体验中，在慢慢建立自己的生活秩序\n2.计划起号一个乡村生活赛道的账号，去采访一些村里有意思的人\n3.在给一个朋友做生日礼物的电子书游戏\n4.在策划村里的一个市集活动\n5.每天晚上和朋友一起直播做饭（胡闹厨房）\n【可提供的技能/资源】\n1.我做过一期死亡遗愿清单茶话会活动，可以带你一起梳理人生价值观排序和梳理遗愿清单，给自己写讣告\n2.住过杭州很多青旅，可以推荐杭州的青旅和一些在地活动群\n3.喜欢摄影，朋友说我摄影很有千禧年代风格，线下可以一起创作一组作品\n4.有很多想法，可以一起进行活动的头脑风暴，做一些好玩的东西\n5.很多朋友说和我聊天很开心，感觉有被很好的倾听和反馈，所以欢迎来和我聊天～\n\n【我想要什么支持/资源】\n小红书起号的一些经验和指导\n行动力提高的一些方法\n乡村生活玩法的一些创意\n有意思的人的微信（哈哈说不定什么时候能共创一下）\n\n【在这两周想做什么】\n1.拉一个好好吃饭群，分享早午晚三餐\n2.找一些对乡村生活感兴趣的人一起交流共创一些有意思的东西",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "光  想做一个村漂日记分享群，和大家一起共创一些村里的新玩法",
+          "source": "群内想法接龙 · A07"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p076",
       "name": "H.C.C",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p077",
@@ -615,15 +899,19 @@ window.COMMUNITY = {
       "summary": "自称阿真，UX 设计师；重拾画画，想做防运动损伤的动作集锦。",
       "intro": "【怎么称呼】阿真\n【最近在什么地方】深圳\n【快速了解你的一些词】没有什么tag的平凡人类，目前是个UX设计师，比较内耗、开始困难但很能坚持、时i时e\n【最近在做什么】在坚持运动，尝试捡起画画这个兴趣爱好，在做一个设计规范的skill（进度5%），在建立一个自我觉察和支持系统\n【可提供的技能/资源】这个问题好有压力…会一些界面设计的基本技能吧，擅于倾听和从特别的角度分析问题（工作上或者生活上）\n【我想要什么支持/资源】不知道...从后一个问题来说想要一个能组织deeptalk的人吧，不太擅长组织活动\n【在这两周想做什么】头脑风暴的有几个：1）想做一个避免运动损伤的动作集锦，因为很喜欢飞盘，会发现小白玩飞盘很容易受伤，如果做一些功能性训练能避免很多损伤，成果可以是demo也可以是其他形式；2）想组织/参加一个关于人生困境的deeptalk，有点像美国的互助会，每个人可以分享最近的困扰和收获到的一些人生感悟，以自己为案例来讲故事；3）因为最近在重拾画画，想画5张明信片送给大家。但是本人重度拖延症，看起来只有第3个比较能实现…",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": true
     },
     {
       "key": "p078",
       "name": "聂钰霖Lynne心力教练 陪你身心归位",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p079",
@@ -631,23 +919,34 @@ window.COMMUNITY = {
       "summary": "在杭州养身体，愿意交流 coding、英语口语，也想探索通识读书会。",
       "intro": "矮油\n\n目前在杭州\n\n【快速了解你的一些词】\n\n不工作中……\nINTP\n\n【最近在做什么】\n\n养身体，传统养生\n\n最近买到了一套中式占卜卡牌，感觉很舒适，正在研究中\n\n【可提供的技能/资源】\n\nVibe coding / coding 咨询，这和我之前工作有关，且也是目前自己在搞的一些事情；\n\n英语口语陪练/闲聊，因为之前在美国学习工作了3年；\n\n占卜（曾经学过算命，但是不喜欢看未来命运，因为发现对大多数人来说都是负面作用，但是占卜不太一样的是可以围绕问题发现当前的具体卡点和状态问题）；\n\n想搞一个通识教育的读书会，因为我曾受益于此，而我发现好多大学压根没有像样的人文通识教育给到学生。\n\n\n【我想要什么支持/资源】\n\n扎根人群与大地！好像我对真实人群的需求之间还隔着一层膜；\n\n此外我对业务运营似乎一窍不通。我既不懂社群运营到底是什么东西，也不知道活动该如何组织（或者说懒得组织）。我好像在这方面有点人机，社会化不太足，所以这是一个观察的机会\n\n【在这两周想做什么】\n\n主要是了解和接触更广泛人群的需求，我也会根据我会的杂七杂八的东西支一些摊子，然后获得宝贵的互动和回馈。",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "矮油（看不到消息版） 我对村漂、乡村青年社群很感兴趣诶，想听这类分享。因为我发现我其实根本不想上什么高大上的班，说到底我只是想好好吃饭好好和喜欢的人们创造生活罢了",
+          "source": "群内想法接龙 · A23"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p080",
       "name": "昭苏",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p081",
       "name": "K",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p082",
@@ -655,7 +954,14 @@ window.COMMUNITY = {
       "summary": "正在想做：把大家的一天做成短播客。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "Mickey 想了解大家常规一天是如何度过的 想做成一个短的播客",
+          "source": "群内想法接龙 · A05"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p083",
@@ -663,23 +969,34 @@ window.COMMUNITY = {
       "summary": "在上海从品牌体验设计转向表达性艺术实践，创造可以休息与探索的空间。",
       "intro": "【怎么称呼】Yingting 颖婷 \n【最近在什么地方】上海\n【快速了解你的一些词】\n内在创造力，INFP，\n中女转型：品牌体验设计师burnout后转行表达性艺术疗愈以及艺术创作\n【最近在做什么】\n-创造一些线上/线下空间让大家来休息与探索自己的内在世界\n-探索如何不费力的生活\n-学会坚持做自己喜欢的事情\n\n【可提供的技能/资源】\n-提供表达性艺术疗愈团体活动策划与带领～\n-提供线上1V1的潜意识探索，目前计划开放3个免费名额各一次体验（60–90分钟），通过心理卡牌与艺术疗愈方式，面向有具体人生困惑或情绪压力、身心状态相对稳定的成年人（非心理咨询或治疗）。希望参与者能在体验后提供真实的感受与反馈。\n\n【我想要什么支持/资源】\n- 各种好玩的活动合作，如果你有场地/社群/技能等等可以合作的～\n\n【在这两周想做什么】\n尝试线上的团体活动, 最新的一次为：\n12月10日的线上女性自我关爱围圈，主题为「温柔地放下」，放下这一年的重量轻装上阵。感兴趣的可以联系我～",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "Yingting 🎨颖婷  我会开始定期做一个女性创意自我关爱围圈活动 Women’s creative self-care circle. 是一个基于表达性艺术疗愈的自我关爱体验与练习，会线上线下都尝试一下，每次也可以尝试邀请不同的嘉宾来合作带领。第一期打算在12.10线上举办～",
+          "source": "群内想法接龙 · B04"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p084",
       "name": "Lynnnln",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p085",
       "name": "噻雷鸭🎈",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p086",
@@ -687,7 +1004,9 @@ window.COMMUNITY = {
       "summary": "分享自己的胡思乱画，在画画里继续探索。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": true
     },
     {
       "key": "p087",
@@ -695,15 +1014,19 @@ window.COMMUNITY = {
       "summary": "正在学习怎么做自己，喜欢聊心灵成长、自我探索与感受。",
       "intro": "【怎么称呼】 望舒\n\n【快速了解你的一些词】一个正在学习怎么做自己的人类，喜欢帮助人类解决一些心灵成长与感受上的课题，infp\n\n【可提供的技能/资源】 玄学上的一些技能以及情绪上的包裹以及一些成长与感悟，具体的还不太能定义，不过给我的反馈都是很擅长疗愈，我的所有朋友有问题都爱来找我聊天\n\n【我想要什么支持/资源】 还不太清楚……可能想收集更多样本，欢迎更多朋友带着对自我的探索欲和与世界的相处角度来找我玩，因为之前一直是以自己的视角观察人类和世界，体验很少，也有相当的局限性，想更了解别人，也更能把我的技能发挥出来帮到更多人\n\n【在这两周想做什么】 随缘……如果有朋友有一些需求可以随缘聊聊，也许会有意想不到的收获~",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": true
     },
     {
       "key": "p088",
       "name": "一他",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p089",
@@ -713,7 +1036,14 @@ window.COMMUNITY = {
       "images": [
         "assets/成员作品/圆圆-接龙详情长图.png"
       ],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "圆圆的小脑瓜 目前的想法是想做一个这样的尝试玩玩看：为你人生设计下一段剧情场景，比如你的项目：为你人生设计下一段剧情场景，比如你的目标是什么，做一件怎样的事情可以打开这个局面呢？就像小说主角进入场景后开始了新剧情一样，我会和你一起来写一段场景素材，然后你自己去现实生活里实践落地，可以给我反馈",
+          "source": "群内想法接龙 · A34"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p090",
@@ -721,23 +1051,29 @@ window.COMMUNITY = {
       "summary": "在南昌暂居，整理读书笔记、学习 AI，也在练习写作和表达。",
       "intro": "【怎么称呼】kang\n\n【最近在什么地方】南昌（暂居）\n\n【快速了解你的一些词】\ni人，大五人格（高神经质 + 低外向）；\n无业3年+的流动人士；\n喜欢绿色、收纳、整理；\n在多梦、鼻炎下生存的低电量者；\n舒适区是图书馆...\n\n【最近在做什么】\n整理我的读书笔记；\n收集自己散落的想法；\n在附近游玩；\nAI学习ING；\n提升精力ING（改善睡眠、鼻炎，多运动）...\n\n【可提供的技能/资源】\n① 短居（旅行）好物分享（偏个人化）\n②文具好物分享（走到哪都需要一个大书桌安放一下自己）\n③书籍推荐/分享（不上班的几年，在图书馆读过的一本本书都帮助到了我）\n...\n\n【我想要什么支持/资源】\n一次能够让我成功，感受自身价值的实践吧！（许个愿）\n\n【在这两周想做什么】\n① 继续学习AI（Agent等），有个小产品就更好了！\n② 写作和表达：以往的输入很多，但是输出却很少...\n③ 多参与、和真实的人互动",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": true
     },
     {
       "key": "p091",
       "name": "努力成为中医的璇仔",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p092",
       "name": "逸枝云雀",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p093",
@@ -745,7 +1081,9 @@ window.COMMUNITY = {
       "summary": "公益与社创背景，正在筹备国际共居共工项目，想用 Agent 帮助运营。",
       "intro": "【怎么称呼】一妙Mia\n【最近在什么地方】上海\n\n【快速了解你的一些词】\n5年全职公益人、ENFP高能量风向星座、用理性的方式实现理想主义\n\n【最近在做什么】\n- 自己的国际共居和共工项目前期运营\n- 海外社媒运营素材积累\n- 报复性社交娱乐后的精神修复\n\n【可提供的技能/资源】\n公益社创行业经经验、商业化设计、活动创意策划（工作中服务方大多是TOP500）\n活动主持、上海办公学习场所推荐（大数据整理完成、待实测）\n\n【我想要什么支持/资源】\n‼️搭个agent无痛运营社媒 ‼️落地自己的个人网站 ‼️找朋友内测活动（比如晚上10点-凌晨2点找24营业的场所去办公）\n\n【在这两周想做什么】——行动",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": true
     },
     {
       "key": "p094",
@@ -753,15 +1091,24 @@ window.COMMUNITY = {
       "summary": "自称辣辣，有前端开发与心理咨询经验，想让零碎技能连接真实需求。",
       "intro": "【怎么称呼】辣辣\n【最近在什么地方】北京\n\n【快速了解你的一些词】\n10年前端开发、5年心理咨询、INFP\n【最近在做什么】\n-努力摆烂+研究如何不打工赚钱\n- 好好吃饭、维持自己的能量状态\n- 开始每天写自我记录\n\n【可提供的技能/资源】\n- 前端、ai使用相关\n- 服装制板相关（大学专业）\n- 音疗、觉察、自我探索、灵性成长、团体、心理咨询相关\n- 擅长表达但系统架构能力略有不足\n【我想要什么支持/资源】\n- 怎么把我脑内零碎的知识、技能服务人、和社会链接\n\n\n【在这两周想做什么】——行动、观察、多参与",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "Willa🌶微辣啦  1 想搞一个按月来的记录日记（包括不限于觉察、感恩、反思）目的是借记录整理自己的思绪；2 AI coding的分享 3需要请教：动力不足什么也不想干、持续处于低谷、兴趣缺缺、没自信怎么办？",
+          "source": "群内想法接龙 · A25"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p095",
       "name": "大牙",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p096",
@@ -769,15 +1116,24 @@ window.COMMUNITY = {
       "summary": "正在想做：小白如何开始 coding 和播客。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "ZHAOYONG ，分享小白如何开始 vibe coding，以及如何开始做自己的播客，及寻找搞事伙伴。",
+          "source": "群内想法接龙 · A27"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p097",
       "name": "🌊高望舒🌲",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p098",
@@ -785,15 +1141,24 @@ window.COMMUNITY = {
       "summary": "正在想做：一起唱流行戏腔、散步。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "camellia  \n针对情志不舒，容易焦虑，失眠人群活动。我长期看的中医是北京的前沿专家，给我提供了非药物的医嘱，帮助我生发阳气。活动:唱歌（戏腔，流行都行）\n我提供流行戏腔教学（非专业），找早上十点前下午3-5点能唱歌的朋友，伴散步可以联动其他健康记录活动，看效果。活动免费，旨在交流健康 管理情绪。",
+          "source": "群内想法接龙 · B06"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p099",
       "name": "郑天骄Tiffany",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p100",
@@ -801,7 +1166,14 @@ window.COMMUNITY = {
       "summary": "正在想做：Glide 妙划：Mac 小工具体验摊。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "阿布-D 我想带自己做的一款 Mac 小工具 Glide（妙划）来摆摊玩！平时在 Mac 上要开好几个软件才能搞定的鼠标划线手势、拖拽分屏、窗口切换和外接鼠标滚轮反向，我把它们合进了一个只有几 MB 的小软件里。想在群里摆个体验摊，邀请用 Mac 的小伙伴来当公测体验官（学费同 #17，用一个真实的吐槽或建议来换就好哈哈）",
+          "source": "群内想法接龙 · A35"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p101",
@@ -809,7 +1181,14 @@ window.COMMUNITY = {
       "summary": "喜欢手作、游泳、环保与可持续生活，想认识不同的人和生活方式。",
       "intro": "【怎么称呼】 星星 \n\n【快速了解你的一些词】 \nINFP 三分钟热度 体验派 喜欢独处 敏锐的观察者和感受者  不喜欢规则、束缚、一成不变，更喜欢灵活、变化。环保 可持续生活 \n\n【最近在做什么】 \n1️⃣在学游泳，自由泳马上学成归来了哈哈哈。2️⃣在玩一些毛线，钩帽子包包杯垫，织了一条苏菲小围巾，给朋友们准备了毛线有关的冬日礼物。\n3️⃣在看书 刚看完游本昌的自传《补拙记》，在读的是黑塞的《即使在黑暗的日子里》\n4️⃣最近也在看Michael大麦哥的视频，很多观点对我很受启发。\n5️⃣尝试在23点前睡觉。\n6️⃣做环保酵素，目前我做了三瓶酵素，分别是无患子桂花酵素，佛手柑酵素，果皮酵素\n\n【可提供的技能/资源】 \n1️⃣其实对这个问题有点迷茫，因为我其实是一个很乐于尝试的人，但对于尝试的事物都不能算作精通。我个人的动手能力比较强，或许如果有想尝试做一些手工的小伙伴可以一起交流分享，我可以教你钩织入门、尤克里里入门、的简单针法。\n2️⃣我养过守宫和蜘蛛，有关于它们在喂养过程中出现的问题我也可以分享或者解答。\n3️⃣寺庙义工经验 如果你对寺庙义工感兴趣，但想更细致的了解关于义工工作内容或其他相关问题都可以问我，也希望能认识志同道合的伙伴。\n\n【我想要什么支持/资源】 \n1️⃣我目前想尝试将自己做的一些手工卖出去，想听一听有这方面经验的朋友分享关于手工如何能够更好地卖出去的方法。\n2️⃣在生活中可持续践行的环保小妙招\n3️⃣任何关于身心疗愈方面的知识\n\n【在这两周想做什么】 \n通过这次活动认识不同的、有趣的、丰满的一些人和事，主要是感觉上班上久了自己的思维有一定的固化，但我不喜欢这样，所以主要还是想通过这个活动认识不同的人和生活方式。开阔自己的心灵视野",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "家璐 想以“三分钟热度对生活的影响”为主题，互相分享那些三分钟热度之尝试，或者是你想尝试的但还没有去做的，也可以一起分享。聊聊这些尝试对人生和当下的生活产生了哪些新的思考。",
+          "source": "群内想法接龙 · A18"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p102",
@@ -817,7 +1196,14 @@ window.COMMUNITY = {
       "summary": "自称九九尤，正在梳理个人资源，尝试把想做的事往前推进。",
       "intro": "【怎么称呼】九九尤\n【最近在什么地方】泉州\n\n【快速了解我】\n女，绿老头人格，近20年职场人。\n一个普通人，时间和金钱都有限，有点怂，也容易内耗。但最近想试着主动一点，看看自己还能创造些什么。\n\n【最近在做的事】\n1.梳理自己的资源：财务状况、个人特质、人际关系。\n2.练习「自我暴露」：录唱歌视频、在群里主动发言，让自己的声音更多地出现在真实世界里。\n\n【我可以提供】\n1.资源梳理：分享自己梳理个人资源的思路和经验。\n2.行动搭子：与同款「内耗＋拖延」的伙伴互相打气、互相监督，把想做的事真正推进一点。\n3.线上陪唱：我是鼓励式的非科班唱歌伙伴，曲库较老派（杰伦陶喆台湾四小天后偶像剧等）\n\n【我需要支持】\n1.真实的反馈，欢迎感兴趣的朋友一起参与、交流和试用。\n2.学习搭建 Agent，以及其他用科技工具帮自己更有效率地往前走的方法。\n\n【这两周想做的事】\n1. 分享和交流「个人财务三张表」的梳理方法：尝试把企业财报中的资产负债表、利润表、现金流量表转换成普通人也能使用的个人财务盘点工具。\n2. 完成自己的「个人灵感板」：梳理已有的经历、能力、知识和兴趣，尝试找到新的组合与发展可能。",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "Gogo Tsao🦄 想通过一个“个人灵感板”活动，与想突破创作限制以及追求个人成长的朋友一起用“押金制”逼自己行动一把。流程是先梳理个人真实特质，再基于特质拓展表达的角度，最终产出至少一项作品。",
+          "source": "群内想法接龙 · A30"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p103",
@@ -825,7 +1211,18 @@ window.COMMUNITY = {
       "summary": "北京的手作爱好者，养花养猫，想带着自己缝的小东西去摆摊。",
       "intro": "梦盈\n\n定居北京\n\n【快速了解你的一些词】\n\n北京土著\n\nINFP（视情况也能做E\n\n手作爱好者（主要是做\n\n养花\n\n养猫\n\n好奇心重\n\n三分钟热度（后果就是——博，但大部分不精\n\n阅读博主（虽然现在主页已经乱的没边儿了\n\n重新社会化ing\n\n随手记（正所谓“好记性不如烂笔头”，然后满桌子糊便签这样……\n\n【最近在做什么】\n\n尝试做副业\n\n找回一些生活热情\n\n【可提供的技能/资源】\n\n绿植医生\n\n缝纫入门（书也行，我去偷样书/doge/\n\n养宠小技巧（常见宠物，我家就没养过狗，别的基本都养过了\n\n【我想要什么支持/资源】\n\n一些制品方向和定价小tip——因为打算卖点手缝的小东西去摆摊，但是并不会定价（感觉市集的东西简简单单就卖好～贵，说实话，要我定那么高，我都不好意思＼但是又怕被骂“工贼”，因为网上刷到过太多那种被主理人贴脸的呛的了\n\n【在这两周想做什么】\n\n想给自己再加点产品思路\n\n——目前已有大方向的产品是两款书签\n\n——概念方向，大致定好了\n\n——但是产品的品类上，感觉还是略少了点，主要是太单一",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "柳梦盈  \n🙏🏻好奇心强+三分钟热度，且“差生文具多”，于是广泛涉猎但很难说“精通＿ ＿”\n🙏🏻先后跳过大量坑，如手帐＼缝纫＼刺绣＼射箭＼素描＼钢笔（目前已接近出坑）＼彩墨……\n🙏🏻小地瓜有一个阅读向的账号（虽然目前已经杂的快没边儿了），正在尝试有无“顺便挣点钱”的可能，最近的计划是——等开春去手作市集摆摊",
+          "source": "群内想法接龙 · A24"
+        },
+        {
+          "text": "柳梦盈  \n🙏🏻好奇心强+三分钟热度，且“差生文具多”，于是广泛涉猎但很难说“精通＿ ＿”\n🙏🏻先后跳过大量坑，如手帐＼缝纫＼刺绣＼射箭＼素描＼钢笔（目前已接近出坑）＼彩墨……\n🙏🏻小地瓜有一个阅读向的账号（虽然目前已经杂的快没边儿了），正在尝试有无“顺便挣点钱”的可能，最近的计划是——等开春去手作市集摆",
+          "source": "群内想法接龙 · A36"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p104",
@@ -833,23 +1230,29 @@ window.COMMUNITY = {
       "summary": "自称小赫，在湛江探索易经与社群，也希望为流浪猫寻找领养。",
       "intro": "【怎么称呼】小赫\n\n【最近在什么地方】\n在广东湛江，之前在上海的时间比较久\n\n【快速了解你的一些词】\n三分钟热度，00后，通过自己gap体验不同的城市，认识不同的人慢慢发现自己最喜欢研究易经和中医 infp 曾经gap期间做过一些义工志愿者，大理脱口秀义工，或者一些省钱的旅行，喜欢体验这个世界，慢热，朋友觉得跟我聊天会很放松，有时候会做一些自己不擅长的事情来突破自己，也是在体验过程中发现自己慢慢变得勇敢\n\n【最近在做什么】\n曾经很想了解自己，喜欢研究MBTI，星座，人类图，八字，最终跟一位道家老师系统学习八字，最近在跟一位一起学习易经中医的朋友建一个群来分享一下对这些感兴趣的群，这位朋友也是在做线上绘画等疗愈，也是因为参加了这位朋友的线上7天天赋探索，让我最近的行动力强了很多\n\n【可提供的技能/资源】\n1.现在在低碳环保行业\n2.可以通过易经不限于手机号数字等各种形式来了解一部分自己\n\n【我想要什么支持/资源】\n想要随缘认识一些朋友，认识一些有趣同频的人，或者听一听大家的故事，看一看大家都在如何体验探索，希望对自己技能感兴趣的也可以得到一些真实的反馈\n\n【在这两周想做什么】\n和同频的人把社群运营起来\n在湛江一位朋友收留了20多只流浪猫，也希望找到善良爱猫的人来领养",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": true
     },
     {
       "key": "p105",
       "name": "Jujubee",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p106",
       "name": "盈晶",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "正在分享：一起读书、交流与复盘。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": true
     },
     {
       "key": "p107",
@@ -857,15 +1260,28 @@ window.COMMUNITY = {
       "summary": "自称赵赵，在上海胡乱画画、跳舞、做饭，探索情绪与生活作息景观。",
       "intro": "赵赵，目前在上海\n\n【快速了解你的一些词】\n一个复杂的人，复杂到我想不出精准的几个词来形容自己是谁。所以如这期间你接触我，欢迎反馈你对我什么印象。\n\n【最近在做什么】\n现在每周生活围绕认真做饭吃饭，学习自媒体输出表达，胡乱画画，学跳舞（古风爵士），学网球（水平大概1.5～2.0），学习中医国学相关的东西，冥想练习，偶尔摆摊（通过二手摆摊来进行断舍离），偶尔兼职（看到喜欢的活动有志愿者招募会申请下）。\n\n【可提供的技能/资源】\n1、葡萄酒相关所有咨询：和我的专业有关。有宁夏产区所有酒庄庄主酿酒师的资源，以及各种酒的经销商资源。但目前我身体免疫力问题开始对酒精过敏，不能喝酒，但可提供有关各种咨询合作对接。\n\n2、芳香疗愈及精油使用咨询：因为学酒的缘故培养了我对各种气味的敏感度，所以接触学了芳香疗愈，起因是和人聊天对我消耗很大，但香气会立刻让我放松。借助香气和各种感知力觉察，几乎不通过药物解决了我的焦虑抑郁，睡眠障碍，牙龈发炎，日常感冒，运动损伤等问题。\n\n\n【我想要什么支持/资源】\n如果我们一起在这个群里共同参与了具体项目，有了一些接触让你印象深刻，在活动最后我希望得到一些“关于我这个人和我做的事情的各种反馈”。\n\n\n【这两周想做什么】\n绘画疗愈工作坊探索🎨【可见俏也的共享文档链接】\n最近很喜欢胡乱画画，体验了各种艺术疗愈活动，所以也想做一个身体情绪扫描自画像艺术疗愈探索（帮助了解自己的身体感受情绪）&一周生活作息景观图尝试（帮助建立生活秩序）。\n\n[爱心]参与群里接触到的目前感兴趣的朋友提供的活动：\n和@camellia 学习流行戏腔\n和@瓶子🍶 开始画一套表情包",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "赵珍琪 Zoe 情绪感知绘画艺术疗愈🎨：每日了解一种情绪，每周画一幅自己的情绪肖像。适合高敏/喜欢艺术/身体总是感觉不舒服紧绷焦虑尤其是无缘无故总过敏的朋友。交付：即使不会画画也可以将自己的身体情绪感知创作成看得见的作品。对自己的身体情绪更加清晰了解，正视爱惜自己的身体。",
+          "source": "群内想法接龙 · A28"
+        },
+        {
+          "text": "赵珍琪 Zoe 一周情绪景观艺术疗愈🎨：一张纸无痛打卡作息表，一张图回顾自己一周的生活情绪状态，将自己的生活创作成一幅画。适合希望调整自己作息/了解自己的情绪状态的人。交付：创作一幅属于自己的情绪景观作品。免费参与，只需要晒出一张自己的画和一段参与反馈评价。",
+          "source": "群内想法接龙 · B03"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p108",
       "name": "Amy-丫",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p109",
@@ -873,79 +1289,104 @@ window.COMMUNITY = {
       "summary": "正在想做：健康社群与 AI 机械臂。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [
+        {
+          "text": "猛吃鱼全网同名（虽然搜也搜不到），我在深圳，是干金融的医疗人，在经营自己的小生意，想做有影响力的社群和活动，聚焦在健康，金融，生命关怀这些领域，想吸引更多年轻人，也想给自己搭建一个AI机械臂，想法很美好现实很骨感，我的行动力有一点点拉胯，想要有人陪伴或者陪跑，在群里看大家跑，希望能激励自己跑起来",
+          "source": "群内想法接龙 · B05"
+        }
+      ],
+      "hasContent": true
     },
     {
       "key": "p110",
       "name": "tierra",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p111",
       "name": "氢氧化铁",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p112",
       "name": "Faye",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p113",
       "name": "yc",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p114",
       "name": "wandering",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p115",
       "name": "Mochit",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p116",
       "name": "小坤坤Anita",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p117",
       "name": "一颗星星*",
-      "summary": "已经在群里相遇，期待更多自我介绍。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": true
+      "active": true,
+      "profileSources": [],
+      "hasContent": false
     },
     {
       "key": "p118",
       "name": "拥抱一朵深蓝色的风",
-      "summary": "还没留下自我介绍，先在这里认识一下。",
+      "summary": "暂未收录介绍、作品或计划。",
       "intro": "",
       "images": [],
-      "active": false
+      "active": false,
+      "profileSources": [],
+      "hasContent": false
     }
   ],
   "ideas": [
