@@ -6400,7 +6400,8 @@ window.COMMUNITY = {
   "webImages": {
     "assets/成员作品/一起改造温暖的home-群二维码.png": {
       "width": 1146,
-      "height": 1662
+      "height": 1662,
+      "src": "assets/网页预览/fc9d2ad30535af61-lossless.webp"
     },
     "assets/成员作品/乔安-植物诊所出诊.png": {
       "width": 1080,
@@ -6464,11 +6465,13 @@ window.COMMUNITY = {
     },
     "assets/成员作品/圆圆-接龙详情长图.png": {
       "width": 1002,
-      "height": 4924
+      "height": 4924,
+      "src": "assets/网页预览/e3fce620b99a774c-lossless.webp"
     },
     "assets/成员作品/外网手工-群二维码.png": {
       "width": 1032,
-      "height": 1492
+      "height": 1492,
+      "src": "assets/网页预览/32084a6363ea8b58-lossless.webp"
     },
     "assets/成员作品/大鱼-胡思乱画1.png": {
       "width": 1280,
@@ -6592,7 +6595,8 @@ window.COMMUNITY = {
     },
     "assets/成员作品/悦读与成长-群二维码.png": {
       "width": 1200,
-      "height": 1850
+      "height": 1850,
+      "src": "assets/网页预览/75c44e1d6b3ab3a8-lossless.webp"
     },
     "assets/成员作品/柳梦盈-三角书签.jpg": {
       "width": 3072,
@@ -6720,11 +6724,13 @@ window.COMMUNITY = {
     },
     "assets/成员作品/自内由心创意健康-群二维码.png": {
       "width": 966,
-      "height": 1518
+      "height": 1518,
+      "src": "assets/网页预览/5462b8db3a24c2b2-lossless.webp"
     },
     "assets/成员作品/自然地运动-群二维码.png": {
       "width": 1146,
-      "height": 1662
+      "height": 1662,
+      "src": "assets/网页预览/f7bcb8429e80b6fd-lossless.webp"
     },
     "assets/成员作品/菜籽菌-Color-Walk.png": {
       "width": 1072,
@@ -6803,7 +6809,8 @@ window.COMMUNITY = {
     },
     "assets/成员作品/表情包分会场群二维码.png": {
       "width": 940,
-      "height": 1492
+      "height": 1492,
+      "src": "assets/网页预览/f98be687c6851da6-lossless.webp"
     },
     "assets/成员作品/食光日记-三餐-17.png": {
       "width": 1024,
@@ -6867,7 +6874,8 @@ window.COMMUNITY = {
     },
     "assets/成员作品/食光日记-群二维码.png": {
       "width": 1100,
-      "height": 1624
+      "height": 1624,
+      "src": "assets/网页预览/e9558adb9845869e-lossless.webp"
     },
     "assets/话题/话题2-10-1.png": {
       "width": 1280,
