@@ -49,3 +49,17 @@
 
 /* 图片有固有尺寸以预留位置；正文图片保持比例。 */
 .chat-message img,.detail-images img{height:auto}.chat-message>a:has(img){display:block}
+
+/* 摆摊灵感在首页最前面，使用没有配图的紧凑标题卡。 */
+.stall-inspiration{padding-top:36px;padding-bottom:42px;border-bottom:1px solid #c7c8b7}
+.stall-inspiration .section-heading{margin-bottom:20px}
+.stall-inspiration .section-heading h2{font-size:clamp(30px,4vw,44px);margin:4px 0 8px}
+.stall-inspiration .section-heading p{margin:6px 0}
+.stall-idea-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:22px 0}
+.stall-idea{display:block;border:1px solid #d6d7c6;background:#fffaf266;padding:12px 16px;border-radius:4px;min-width:0}
+.stall-idea span{display:block;font-size:12px;line-height:1.5;color:var(--green)}
+.stall-idea h3{font-size:18px;line-height:1.5;margin:4px 0 0;overflow-wrap:anywhere}
+.stall-idea:hover{background:#e9eddf;border-color:var(--green)}
+.stall-inspiration .actions{justify-content:flex-start;flex-wrap:wrap;gap:18px}
+@media(max-width:600px){.stall-inspiration{padding:26px 20px 32px}.stall-idea-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.stall-idea{padding:10px 12px}.stall-idea h3{font-size:16px}.stall-inspiration .button{font-size:15px;padding:10px 18px}}
+@media(max-width:520px){header{height:auto;min-height:78px;gap:12px}.brand{flex:0 0 72px}header nav{flex-wrap:wrap;justify-content:flex-end;gap:4px 12px;font-size:12px}header nav a:first-child{display:inline}header nav a[href="#calendar"]{display:none}}
