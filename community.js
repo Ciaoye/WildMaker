@@ -31,7 +31,7 @@ const todayTaipei=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Taipei',year:'
 const qrExpired=g=>Boolean(g.expires&&todayTaipei>=g.expires);
 const groupStatus=g=>qrExpired(g)?'群码已到期':g.qrClear===false?'请索取清晰群码':!g.expires?'入群前请确认':'可以加入';
 $('#groups-grid').innerHTML=D.groups.map(g=>`<article class="group-card"><div><span class="tag">${groupStatus(g)}</span><h3><a href="#group/${g.key}">${esc(g.title)}</a></h3><p>${esc(g.text)}</p><p>${esc(g.ownerLabel||"发起人")} ${author(g.owner)}</p><a href="#group/${g.key}" class="text-link">查看群二维码与进展</a></div><a href="#group/${g.key}" tabindex="-1" aria-hidden="true">${siteImage(g.images[0],"",{card:true})}</a></article>`).join('');
-const official=[['12.01','开始自我介绍','互相认识，分享正在做的事，以及能提供／想得到的支持。仍欢迎补充自我介绍。','阶段安排','俏'],['12.03','继续 Idea 和进度展示','12.03–12.08 · 想法、草图、截图和半成品，都可以拿出来晒一晒。','阶段安排','俏'],['12.05','不上班怎么赚钱的分享','已举办 · 12月6日已在微信群发布视频号回放。<a class="text-link" href="#event/e4">查看分享记录与会后交流 →</a>','官方分享','俏'],['12.11','半成品市集 · 线上半成品大游行','周五19:30 · 腾讯会议172-627-768。带着正在做的东西来串门、收集反馈。<a class="text-link" href="#event/e6">查看介绍与参与接龙 →</a>','官方活动','路苒'],['12.13','AI Agent & Vibe Coding 分享','晚上 · Vibe Coding入门教学，具体钟点待公布。','官方分享','俏'],['12.15','摊位报名截止','先提交介绍，占好自己的摊位。','截止节点','俏'],['12.19','正式开摊 Day 1','在线白板摆摊，路演分享你做的东西。','正式市集','俏'],['12.20','正式开摊 Day 2','继续摆摊、交流与交换。','正式市集','']];
+const official=[['12.01','开始自我介绍','互相认识，分享正在做的事，以及能提供／想得到的支持。仍欢迎补充自我介绍。','阶段安排','俏'],['12.03','继续 Idea 和进度展示','12.03–12.08 · 想法、草图、截图和半成品，都可以拿出来晒一晒。','阶段安排','俏'],['12.05','不上班怎么赚钱的分享','已举办 · 12月6日已在微信群发布视频号回放。<a class="text-link" href="#event/e4">查看分享记录与会后交流 →</a>','官方分享','俏'],['12.11','半成品市集 · 线上半成品大游行','已举办 · 12月11日晚大家分享了村里生活、画画等半成品。<a class="text-link" href="#event/e6">查看活动记录 →</a>','官方活动','路苒'],['12.13','AI Agent & Vibe Coding 分享','晚上 · Vibe Coding入门教学，具体钟点待公布。','官方分享','俏'],['12.15','摊位报名截止','先提交介绍，占好自己的摊位。','截止节点','俏'],['12.19','正式开摊 Day 1','在线白板摆摊，路演分享你做的东西。','正式市集','俏'],['12.20','正式开摊 Day 2','继续摆摊、交流与交换。','正式市集','']];
 const qiaoye=D.people.find(p=>p.name.includes('俏'));
 $('#official-schedule').innerHTML=official.map(([date,title,desc,type,host])=>`<article class="${date==='12.19'||date==='12.20'?'final-day':''}"><time>${date}</time><div><h3>${title}</h3><p>${desc}</p>${host?`<p class="schedule-host">${host==='俏'?author(qiaoye.key):'<a class="person-link" href="#host-luran">路苒</a>'}</p>`:''}</div><span>${type}</span></article>`).join('');
 function renderHome(){renderPeople();renderIdeas();renderNeeds()}
@@ -51,7 +51,7 @@ function route(){
   content=`<p class="eyebrow">认识这位伙伴</p><h1>${esc(p.name)}</h1><p class="profile-intro">${esc(p.summary)}</p>${p.intro?original(p.intro,'群内自我介绍／个人分享'):''}${(p.profileSources||[]).map(x=>original(x.text,x.source)).join('')}${!p.hasContent?'<p class="small">暂未收录介绍、作品或计划。</p>':''}${imageGallery(p.images)}${related.length?`<h2>TA 的灵感与正在做的事</h2><p class="small">来源：群内接龙、自我介绍及作品／计划分享；点开查看原话与来源。</p><div class="gallery-grid">${related.map(ideaCard).join('')}</div>`:''}${wishes.length?`<h2>TA 正在寻找</h2><p class="small">来源：本人在群内提出的需求；点开查看原话。</p><div class="needs-grid">${wishes.map(needCard).join('')}</div>`:''}${events.length?`<h2>TA 发起的活动</h2><p class="small">来源：群内活动分享／飞书活动填报，具体状态见详情。</p><div class="event-grid">${events.map(eventCard).join('')}</div>`:''}${groups.length?`<h2>TA 的分会场</h2><p class="small">来源：群内建群与进展分享。</p>${groups.map(g=>`<p><a class="text-link" href="#group/${g.key}">${esc(g.title)}</a></p>`).join('')}`:''}`;
   }
  }else if(type==='idea'){
-  const i=D.ideas.find(x=>x.key===key);if(i){title=i.title;const img=cover(i);content=`<p class="eyebrow">灵感庙会 · ${esc(i.category)}</p><h1>${esc(i.title)}</h1><p class="detail-byline">${author(i.owner)} <span class="tag">${esc(i.status)}</span></p>${img?`${siteImage(img,i.title+"展示图",{lazy:false,className:"detail-cover"})}`:''}<div class="cover-tools"><label class="file-button">${img?'更换展示图':'添加展示图'}<input type="file" id="cover-upload" accept="image/png,image/jpeg,image/webp" data-key="${i.key}"></label>${overrides[key]?'<button id="restore-cover" class="small-button">恢复原图</button>':''}<span id="cover-status" class="small" role="status">修改仅保存在本机浏览器。</span></div>${i.note?`<p class="editor-note">${esc(i.note)}</p>`:''}${original(i.quote,i.source)}${i.progress?`<h3>半成品进展</h3>${i.progress.map(p=>`<p>${author(i.owner)}：“${esc(p.text).replaceAll('\n','<br>')}”</p>`).join('')}`:''}${imageGallery(i.images)}<p class="detail-tail">想和 TA 继续聊？先看看 ${author(i.owner)} 的人物页，再到主会场按昵称找到 TA。</p>`}
+  const i=D.ideas.find(x=>x.key===key);if(i){title=i.title;const img=cover(i);content=`<p class="eyebrow">灵感庙会 · ${esc(i.category)}</p><h1>${esc(i.title)}</h1><p class="detail-byline">${author(i.owner)} <span class="tag">${esc(i.status)}</span></p>${img?`${siteImage(img,i.title+"展示图",{lazy:false,className:"detail-cover"})}`:''}<div class="cover-tools"><label class="file-button">${img?'更换展示图':'添加展示图'}<input type="file" id="cover-upload" accept="image/png,image/jpeg,image/webp" data-key="${i.key}"></label>${overrides[key]?'<button id="restore-cover" class="small-button">恢复原图</button>':''}<span id="cover-status" class="small" role="status">修改仅保存在本机浏览器。</span></div>${i.note?`<p class="editor-note">${esc(i.note)}</p>`:''}${(i.links||[]).map(link=>`<p><a class="text-link" href="${esc(link.url)}" target="_blank" rel="noopener">${esc(link.label)} ↗</a></p>`).join('')}${original(i.quote,i.source)}${i.progress?`<h3>半成品进展</h3>${i.progress.map(p=>`<p>${author(i.owner)}：“${esc(p.text).replaceAll('\n','<br>')}”</p>`).join('')}`:''}${imageGallery(i.images)}<p class="detail-tail">想和 TA 继续聊？先看看 ${author(i.owner)} 的人物页，再到主会场按昵称找到 TA。</p>`}
  }else if(type==='topic'){
  const t=D.topics.find(x=>x.key===key);if(t){let imageIndex=0;title=t.title;content=`<p class="eyebrow">飘过的话题 · 群聊原文</p><h1>${esc(t.title)}</h1><p class="editor-note">整理摘要：${esc(t.summary)}</p><div class="topic-conversation">${t.messages.map(m=>`<article class="chat-message"><p class="chat-meta">${author(m.owner)} <time>${esc(m.time)}</time></p>${paragraphs(m.text)}${m.images.map(src=>`<a href="${esc(src)}" target="_blank" rel="noopener">${siteImage(src,"这段交流中的配图",{lazy:imageIndex++>0})}</a>`).join('')}${m.links.map((url,n)=>`<a class="text-link resource-link" href="${esc(url)}" target="_blank" rel="noopener">打开原消息中的资源${m.links.length>1?' '+(n+1):''} ↗</a>`).join('')}</article>`).join('')}</div><p class="small">群聊记录截至 ${esc(D.updated)}。保留当时的个人说法和交流过程。</p>`}
  }else if(type==='need'){
@@ -77,35 +77,45 @@ topicCloud.innerHTML=D.topics.map((t,n)=>`<button class="topic-bubble bubble-${n
 function previewTopic(button){const t=D.topics.find(t=>t.key===button.dataset.topic);for(const b of topicCloud.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b===button));$('#topic-preview').innerHTML=`<h3>${esc(t.title)}</h3><p>${esc(t.summary)}</p><a class="text-link" href="#topic/${t.key}">走进这段聊天 ↗</a>`}
 for(const b of topicCloud.querySelectorAll('button')){b.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&!topicPinned)previewTopic(b)});b.addEventListener('focus',()=>previewTopic(b));b.addEventListener('click',()=>{topicPinned=true;previewTopic(b)})}
 
-// Pack measured labels from the centre out on a golden-angle spiral.
-// Extra bounds cover rotation, float travel, and focus outlines.
-let cloudWidth=0;
+// Reserve the complete rotated/moving bounds, not just the unrotated text.
+// A bounded search must never leave an unplaced label at (0, 0).
+let cloudWidth=0,cloudLayoutQueued=false;
 function layoutTopicCloud(){
  const width=topicCloud.clientWidth;if(!width)return;
  cloudWidth=width;
- for(const el of topicCloud.querySelectorAll('button')){el.style.width='auto';el.style.left='0px';el.style.top='0px'}
- const labels=[...topicCloud.querySelectorAll('button')].map((el,index)=>({el,index,w:el.offsetWidth+9,h:el.offsetHeight+12})).sort((a,b)=>b.w*b.h-a.w*a.h);
- const placed=[],edge=18;
+ const edge=8,gap=8,margin=12;
+ const labels=[...topicCloud.querySelectorAll('button')].map((el,index)=>{
+  el.style.left='0px';el.style.top='0px';el.style.width='auto';
+  const measured=Math.ceil(el.offsetWidth);el.style.width=measured+'px';
+  const w=el.offsetWidth,h=el.offsetHeight;
+  const angle=Math.abs(parseFloat(getComputedStyle(el).getPropertyValue('--tilt'))||0)*Math.PI/180;
+  return {el,index,w,h,bw:Math.ceil(w*Math.cos(angle)+h*Math.sin(angle))+margin*2,bh:Math.ceil(h*Math.cos(angle)+w*Math.sin(angle))+margin*2};
+ }).sort((a,b)=>b.bw*b.bh-a.bw*a.bh);
+ if(!labels.length){topicCloud.style.height='0px';return}
+ const placed=[];
  for(const label of labels){
-  let best=null,bestScore=Infinity;
-  for(let step=0;step<18000;step++){
-   const angle=step*2.3999632297+label.index*.37,radius=3*Math.sqrt(step);
-   const x=width/2-45+Math.cos(angle)*radius-label.w/2,y=Math.sin(angle)*radius*.82-label.h/2;
-   if(x<edge||x+label.w>width-edge)continue;
-   if(placed.some(p=>x<p.x+p.w+3&&x+label.w+3>p.x&&y<p.y+p.h+3&&y+label.h+3>p.y))continue;
-   const candidate={...label,x,y},all=[...placed,candidate];
-   const spanW=Math.max(...all.map(p=>p.x+p.w))-Math.min(...all.map(p=>p.x));
-   const spanH=Math.max(...all.map(p=>p.y+p.h))-Math.min(...all.map(p=>p.y));
-   const score=spanW*spanH+spanH*spanH*1.5+radius*radius*.08;
-   if(score<bestScore){best=candidate;bestScore=score}
+  let best=null,bestScore=Infinity,firstFit=-1;
+  const centerX=width<=520?width*(placed.length%2?.75:.25):width/2;
+  for(let step=0;step<40000;step++){
+   const angle=step*2.3999632297+label.index*.37,radius=7*Math.sqrt(step);
+   const x=centerX-label.bw/2+Math.cos(angle)*radius,y=Math.sin(angle)*radius-label.bh/2;
+   if(x<edge||x+label.bw>width-edge)continue;
+   if(placed.some(p=>x<p.x+p.bw+gap&&x+label.bw+gap>p.x&&y<p.y+p.bh+gap&&y+label.bh+gap>p.y))continue;
+   if(firstFit<0)firstFit=step;
+   const score=Math.abs(y+label.bh/2)*1.1+Math.abs(x+label.bw/2-centerX)*.3;
+   if(score<bestScore){best={...label,x,y};bestScore=score}
+   if(step>firstFit+500)break;
   }
-  if(best)placed.push(best);
+  // Grow downwards if needed; every label still gets its own non-overlapping slot.
+  if(!best)best={...label,x:(width-label.bw)/2,y:placed.length?Math.max(...placed.map(p=>p.y+p.bh))+gap:0};
+  placed.push(best);
  }
- const minY=Math.min(...placed.map(p=>p.y)),maxY=Math.max(...placed.map(p=>p.y+p.h));
- const minX=Math.min(...placed.map(p=>p.x)),maxX=Math.max(...placed.map(p=>p.x+p.w)),shiftX=(width-minX-maxX)/2;
- for(const p of placed){p.el.style.width=(p.w-6)+'px';p.el.style.left=(p.x+shiftX+6)+'px';p.el.style.top=(p.y-minY+27)+'px'}
- topicCloud.style.height=(maxY-minY+48)+'px';
+ const minY=Math.min(...placed.map(p=>p.y)),maxY=Math.max(...placed.map(p=>p.y+p.bh));
+ for(const p of placed){p.el.style.left=(p.x+(p.bw-p.w)/2)+'px';p.el.style.top=(p.y-minY+(p.bh-p.h)/2+edge)+'px'}
+ topicCloud.style.height=Math.ceil(maxY-minY+edge*2)+'px';
 }
-new ResizeObserver(()=>{if(topicCloud.clientWidth&&topicCloud.clientWidth!==cloudWidth)layoutTopicCloud()}).observe(topicCloud);
-document.fonts.ready.then(layoutTopicCloud);
-layoutTopicCloud();
+function scheduleTopicCloud(){if(cloudLayoutQueued)return;cloudLayoutQueued=true;requestAnimationFrame(()=>{cloudLayoutQueued=false;layoutTopicCloud()})}
+new ResizeObserver(()=>{if(topicCloud.clientWidth&&topicCloud.clientWidth!==cloudWidth)scheduleTopicCloud()}).observe(topicCloud);
+document.fonts.ready.then(scheduleTopicCloud);
+document.fonts.addEventListener('loadingdone',scheduleTopicCloud);
+scheduleTopicCloud();
