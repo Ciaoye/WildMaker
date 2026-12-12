@@ -71,51 +71,76 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');i
 window.addEventListener('hashchange',route);window.addEventListener('popstate',route);
 renderHome();route();dbReady.then(()=>{renderIdeas();if(location.hash.startsWith('#idea/'))route()});
 
-let topicPinned=false;
-const topicCloud=$('#topic-cloud');
-topicCloud.innerHTML=D.topics.map((t,n)=>`<button class="topic-bubble bubble-${n%3}" data-topic="${t.key}" style="--delay:-${n*2.7}s;--duration:${16+n%4*3}s;--alpha:${[.88,.6,.78,.66,.94,.72,.85,.62,.8][n%9]};--tilt:${[-5,3,-2,4,-3,2,-4,3,0][n%9]}deg" aria-pressed="false">${esc(t.title)}</button>`).join('');
-function previewTopic(button){const t=D.topics.find(t=>t.key===button.dataset.topic);for(const b of topicCloud.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b===button));$('#topic-preview').innerHTML=`<h3>${esc(t.title)}</h3><p>${esc(t.summary)}</p><a class="text-link" href="#topic/${t.key}">走进这段聊天 ↗</a>`}
-for(const b of topicCloud.querySelectorAll('button')){b.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&!topicPinned)previewTopic(b)});b.addEventListener('focus',()=>previewTopic(b));b.addEventListener('click',()=>{topicPinned=true;previewTopic(b)})}
-
-// Reserve the complete rotated/moving bounds, not just the unrotated text.
-// A bounded search must never leave an unplaced label at (0, 0).
-let cloudWidth=0,cloudLayoutQueued=false;
-function layoutTopicCloud(){
- const width=topicCloud.clientWidth;if(!width)return;
- cloudWidth=width;
- const edge=8,gap=8,margin=12;
- const labels=[...topicCloud.querySelectorAll('button')].map((el,index)=>{
-  el.style.left='0px';el.style.top='0px';el.style.width='auto';
-  const measured=Math.ceil(el.offsetWidth);el.style.width=measured+'px';
-  const w=el.offsetWidth,h=el.offsetHeight;
-  const angle=Math.abs(parseFloat(getComputedStyle(el).getPropertyValue('--tilt'))||0)*Math.PI/180;
-  return {el,index,w,h,bw:Math.ceil(w*Math.cos(angle)+h*Math.sin(angle))+margin*2,bh:Math.ceil(h*Math.cos(angle)+w*Math.sin(angle))+margin*2};
- }).sort((a,b)=>b.bw*b.bh-a.bw*a.bh);
- if(!labels.length){topicCloud.style.height='0px';return}
- const placed=[];
- for(const label of labels){
-  let best=null,bestScore=Infinity,firstFit=-1;
-  const centerX=width<=520?width*(placed.length%2?.75:.25):width/2;
-  for(let step=0;step<40000;step++){
-   const angle=step*2.3999632297+label.index*.37,radius=7*Math.sqrt(step);
-   const x=centerX-label.bw/2+Math.cos(angle)*radius,y=Math.sin(angle)*radius-label.bh/2;
-   if(x<edge||x+label.bw>width-edge)continue;
-   if(placed.some(p=>x<p.x+p.bw+gap&&x+label.bw+gap>p.x&&y<p.y+p.bh+gap&&y+label.bh+gap>p.y))continue;
-   if(firstFit<0)firstFit=step;
-   const score=Math.abs(y+label.bh/2)*1.1+Math.abs(x+label.bw/2-centerX)*.3;
-   if(score<bestScore){best={...label,x,y};bestScore=score}
-   if(step>firstFit+500)break;
-  }
-  // Grow downwards if needed; every label still gets its own non-overlapping slot.
-  if(!best)best={...label,x:(width-label.bw)/2,y:placed.length?Math.max(...placed.map(p=>p.y+p.bh))+gap:0};
-  placed.push(best);
- }
- const minY=Math.min(...placed.map(p=>p.y)),maxY=Math.max(...placed.map(p=>p.y+p.bh));
- for(const p of placed){p.el.style.left=(p.x+(p.bw-p.w)/2)+'px';p.el.style.top=(p.y-minY+(p.bh-p.h)/2+edge)+'px'}
- topicCloud.style.height=Math.ceil(maxY-minY+edge*2)+'px';
+// A fixed window shows a few topics at a time; the full set rotates through it.
+const topicCloud=$('#topic-cloud'),topicDialog=$('#topic-preview');
+const topicPause=$('#topic-pause'),motionPreference=matchMedia('(prefers-reduced-motion: reduce)');
+let topicDeck=[],topicUserPaused=false,topicHover=false,topicFocused=false,topicVisible=false;
+let topicWidth=0,topicLaneCount=0;
+function nextTopic(except){
+ if(!topicDeck.length)topicDeck=shuffle([...D.topics]);
+ let index=topicDeck.findIndex(t=>!except.has(t.key));
+ if(index<0){topicDeck=shuffle([...D.topics]);index=topicDeck.findIndex(t=>!except.has(t.key))}
+ return index<0?null:topicDeck.splice(index,1)[0];
 }
-function scheduleTopicCloud(){if(cloudLayoutQueued)return;cloudLayoutQueued=true;requestAnimationFrame(()=>{cloudLayoutQueued=false;layoutTopicCloud()})}
-new ResizeObserver(()=>{if(topicCloud.clientWidth&&topicCloud.clientWidth!==cloudWidth)scheduleTopicCloud()}).observe(topicCloud);
-document.fonts.ready.then(scheduleTopicCloud);
-document.fonts.addEventListener('loadingdone',scheduleTopicCloud);
-scheduleTopicCloud();
+function fillTopic(button){
+ const active=new Set([...topicCloud.children].filter(b=>b!==button).map(b=>b.dataset.topic));
+ // Do not repeat the same topic immediately after a pass.
+ if(D.topics.length>topicCloud.children.length)active.add(button.dataset.topic);
+ const t=nextTopic(active);if(!t)return;
+ button.dataset.topic=t.key;button.textContent=t.title;
+ button.style.setProperty('--tilt',`${(Math.random()*4-2).toFixed(1)}deg`);
+}
+function syncTopicMotion(){
+ const paused=topicUserPaused||topicHover||topicFocused||!topicVisible||topicDialog.open||motionPreference.matches;
+ topicCloud.classList.toggle('is-paused',paused);
+ topicCloud.classList.toggle('reduce-motion',motionPreference.matches);
+ topicPause.textContent=motionPreference.matches?'已减少动态':topicUserPaused?'继续飘动':'暂停飘动';
+ topicPause.setAttribute('aria-pressed',String(topicUserPaused||motionPreference.matches));
+ topicPause.disabled=motionPreference.matches;
+}
+function layoutTopicWindow(){
+ const width=topicCloud.clientWidth;if(!width)return;
+ const lanes=Math.min(D.topics.length,width<600?4:5);
+ topicCloud.style.setProperty('--travel',`${width+12}px`);
+ if(lanes===topicLaneCount&&topicCloud.children.length){topicWidth=width;return}
+ topicWidth=width;topicLaneCount=lanes;topicCloud.replaceChildren();
+ const height=topicCloud.clientHeight,edge=14,laneHeight=(height-edge*2)/Math.max(lanes,1);
+ for(let n=0;n<lanes;n++){
+  const button=document.createElement('button');button.type='button';button.className=`topic-float bubble-${n%3}`;
+  button.style.top=`${edge+laneHeight*(n+.5)}px`;
+  const duration=(width<600?19:27)+Math.random()*6;
+  button.style.setProperty('--duration',`${duration}s`);
+  button.style.setProperty('--delay',`${-duration*(.25+Math.random()*.4)}s`);
+  button.style.setProperty('--rise',`${n%2?4:-4}px`);
+  topicCloud.append(button);fillTopic(button);
+  button.addEventListener('animationiteration',()=>fillTopic(button));
+  button.addEventListener('click',()=>openTopic(button.dataset.topic));
+ }
+ syncTopicMotion();
+}
+function openTopic(key){
+ const t=D.topics.find(t=>t.key===key);if(!t)return;
+ $('#topic-dialog-content').innerHTML=`<p class="eyebrow">群里的聊天</p><h3 id="topic-dialog-title">${esc(t.title)}</h3><p class="topic-summary">${esc(t.summary)}</p><a class="button outline" href="#topic/${t.key}">看看这段聊天 ↗</a>`;
+ topicDialog.showModal();syncTopicMotion();
+}
+$('#topic-all').addEventListener('click',()=>{
+ $('#topic-dialog-content').innerHTML=`<p class="eyebrow">${D.topics.length} 个话题</p><h3 id="topic-dialog-title">群里在聊什么？</h3><div class="topic-list">${D.topics.map(t=>`<a href="#topic/${t.key}">${esc(t.title)} <span aria-hidden="true">↗</span></a>`).join('')}</div>`;
+ topicDialog.showModal();syncTopicMotion();
+});
+$('.topic-close').addEventListener('click',()=>topicDialog.close());
+// Clicking the backdrop or pressing Escape closes the preview; topic links keep their existing routes.
+ topicDialog.addEventListener('click',event=>{
+ if(event.target.closest('a[href^="#topic/"]'))topicDialog.close();
+ if(event.target===topicDialog){const r=topicDialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)topicDialog.close()}
+});
+ topicDialog.addEventListener('close',syncTopicMotion);
+ topicPause.addEventListener('click',()=>{topicUserPaused=!topicUserPaused;syncTopicMotion()});
+ $('#topic-refresh').addEventListener('click',()=>{for(const b of topicCloud.children)fillTopic(b)});
+ topicCloud.addEventListener('pointerenter',event=>{if(event.pointerType==='mouse'){topicHover=true;syncTopicMotion()}});
+ topicCloud.addEventListener('pointerleave',()=>{topicHover=false;syncTopicMotion()});
+ topicCloud.addEventListener('focusin',()=>{topicFocused=true;syncTopicMotion()});
+ topicCloud.addEventListener('focusout',event=>{if(!topicCloud.contains(event.relatedTarget)){topicFocused=false;syncTopicMotion()}});
+ new IntersectionObserver(entries=>{topicVisible=entries[0].isIntersecting;syncTopicMotion()}).observe(topicCloud);
+ new ResizeObserver(()=>{if(topicCloud.clientWidth!==topicWidth)layoutTopicWindow()}).observe(topicCloud);
+ motionPreference.addEventListener('change',syncTopicMotion);
+ layoutTopicWindow();
