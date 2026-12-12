@@ -42,7 +42,7 @@
 @media(max-width:520px){header{height:auto;min-height:78px;gap:12px}.brand{flex:0 0 72px}header nav{flex-wrap:wrap;justify-content:flex-end;gap:4px 12px;font-size:12px}header nav a:first-child{display:inline}header nav a[href="#calendar"]{display:none}}
 
 
-/* 固定高度的话题窗口；每条轨道一次只放一个话题，经过后换成下一个。 */
+/* 固定高度的话题窗口；手机8条轨道，电脑两组轨道同时展示话题，经过后换成下一个。 */
 .topic-section{padding-top:56px;padding-bottom:56px}
 .topic-section h2{font-size:34px;margin-bottom:14px}
 .topic-toolbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:16px}
@@ -67,3 +67,10 @@
 .topic-close{position:absolute;top:12px;right:12px;width:40px;height:40px;font-size:26px;line-height:1;border:0;border-radius:50%;background:transparent;color:var(--green);cursor:pointer}
 .topic-close:hover{background:#e8ecdf}.topic-list{display:grid;gap:0}.topic-list a{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid #dedfce;font-size:16px}
 @media(max-width:520px){.topic-section{padding:36px 20px}.topic-section h2{font-size:27px}.topic-toolbar{gap:12px}.topic-cloud{height:320px;border-radius:18px}.topic-float{font-size:17px;padding:7px 10px}.topic-float.bubble-1{font-size:16px}.topic-float.bubble-2{font-size:18px}.topic-dialog{padding:30px 22px}.topic-dialog h3{font-size:24px}.topic-summary{font-size:15px;line-height:1.8}}
+
+/* 增加同屏数量，保持原来的横向速度；每个小窗口独立裁切，避免文字相撞。 */
+.topic-lane{position:absolute;overflow:hidden}
+.topic-lane .topic-float{max-width:calc(100% - 24px);padding:4px 8px;font-size:18px;line-height:1.25;white-space:nowrap}
+.topic-lane .topic-float.bubble-1{font-size:17px}.topic-lane .topic-float.bubble-2{font-size:19px}
+.topic-cloud.reduce-motion .topic-float{transform:translateX(12px)}
+@media(max-width:520px){.topic-lane .topic-float{font-size:15px}.topic-lane .topic-float.bubble-1{font-size:15px}.topic-lane .topic-float.bubble-2{font-size:16px}}

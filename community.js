@@ -75,7 +75,7 @@ renderHome();route();dbReady.then(()=>{renderIdeas();if(location.hash.startsWith
 const topicCloud=$('#topic-cloud'),topicDialog=$('#topic-preview');
 const topicPause=$('#topic-pause'),motionPreference=matchMedia('(prefers-reduced-motion: reduce)');
 let topicDeck=[],topicUserPaused=false,topicHover=false,topicFocused=false,topicVisible=false;
-let topicWidth=0,topicLaneCount=0;
+let topicWidth=0,topicLaneCount=0,topicColumns=0;
 function nextTopic(except){
  if(!topicDeck.length)topicDeck=shuffle([...D.topics]);
  let index=topicDeck.findIndex(t=>!except.has(t.key));
@@ -83,12 +83,12 @@ function nextTopic(except){
  return index<0?null:topicDeck.splice(index,1)[0];
 }
 function fillTopic(button){
- const active=new Set([...topicCloud.children].filter(b=>b!==button).map(b=>b.dataset.topic));
+ const active=new Set([...topicCloud.querySelectorAll('.topic-float')].filter(b=>b!==button).map(b=>b.dataset.topic));
  // Do not repeat the same topic immediately after a pass.
- if(D.topics.length>topicCloud.children.length)active.add(button.dataset.topic);
+ if(D.topics.length>topicCloud.querySelectorAll('.topic-float').length)active.add(button.dataset.topic);
  const t=nextTopic(active);if(!t)return;
  button.dataset.topic=t.key;button.textContent=t.title;
- button.style.setProperty('--tilt',`${(Math.random()*4-2).toFixed(1)}deg`);
+ button.style.setProperty('--tilt',`${(Math.random()*1.2-.6).toFixed(1)}deg`);
 }
 function syncTopicMotion(){
  const paused=topicUserPaused||topicHover||topicFocused||!topicVisible||topicDialog.open||motionPreference.matches;
@@ -100,19 +100,24 @@ function syncTopicMotion(){
 }
 function layoutTopicWindow(){
  const width=topicCloud.clientWidth;if(!width)return;
- const lanes=Math.min(D.topics.length,width<600?4:5);
- topicCloud.style.setProperty('--travel',`${width+12}px`);
- if(lanes===topicLaneCount&&topicCloud.children.length){topicWidth=width;return}
- topicWidth=width;topicLaneCount=lanes;topicCloud.replaceChildren();
- const height=topicCloud.clientHeight,edge=14,laneHeight=(height-edge*2)/Math.max(lanes,1);
- for(let n=0;n<lanes;n++){
+ const columns=width>=760?2:1,lanes=Math.min(8,Math.ceil(D.topics.length/columns));
+ if(lanes===topicLaneCount&&columns===topicColumns&&width===topicWidth)return;
+ topicWidth=width;topicLaneCount=lanes;topicColumns=columns;topicCloud.replaceChildren();
+ const height=topicCloud.clientHeight,edge=12,laneHeight=(height-edge*2)/Math.max(lanes,1),cellWidth=width/columns;
+ for(let n=0;n<lanes*columns&&n<D.topics.length;n++){
+  const lane=document.createElement('div');lane.className='topic-lane';
+  lane.style.cssText=`left:${n%columns*cellWidth}px;top:${edge+Math.floor(n/columns)*laneHeight}px;width:${cellWidth}px;height:${laneHeight}px`;
+  lane.style.setProperty('--travel',`${cellWidth+12}px`);
   const button=document.createElement('button');button.type='button';button.className=`topic-float bubble-${n%3}`;
-  button.style.top=`${edge+laneHeight*(n+.5)}px`;
-  const duration=(width<600?19:27)+Math.random()*6;
+  button.style.top='50%';lane.append(button);topicCloud.append(lane);fillTopic(button);
+  const buttonWidth=button.offsetWidth;
+  // Keep the existing travel speed when the desktop window is split into two columns.
+  const duration=((width<600?19:27)+Math.random()*6)*(cellWidth+buttonWidth)/(width+buttonWidth);
   button.style.setProperty('--duration',`${duration}s`);
-  button.style.setProperty('--delay',`${-duration*(.25+Math.random()*.4)}s`);
-  button.style.setProperty('--rise',`${n%2?4:-4}px`);
-  topicCloud.append(button);fillTopic(button);
+  const targetX=12+Math.random()*Math.max(0,cellWidth-buttonWidth-24);
+  const phase=(cellWidth+12-targetX)/(cellWidth+buttonWidth+24);
+  button.style.setProperty('--delay',`${-duration*phase}s`);
+  button.style.setProperty('--rise',`${n%2?1:-1}px`);
   button.addEventListener('animationiteration',()=>fillTopic(button));
   button.addEventListener('click',()=>openTopic(button.dataset.topic));
  }
@@ -135,7 +140,7 @@ $('.topic-close').addEventListener('click',()=>topicDialog.close());
 });
  topicDialog.addEventListener('close',syncTopicMotion);
  topicPause.addEventListener('click',()=>{topicUserPaused=!topicUserPaused;syncTopicMotion()});
- $('#topic-refresh').addEventListener('click',()=>{for(const b of topicCloud.children)fillTopic(b)});
+ $('#topic-refresh').addEventListener('click',()=>{for(const b of topicCloud.querySelectorAll('.topic-float'))fillTopic(b)});
  topicCloud.addEventListener('pointerenter',event=>{if(event.pointerType==='mouse'){topicHover=true;syncTopicMotion()}});
  topicCloud.addEventListener('pointerleave',()=>{topicHover=false;syncTopicMotion()});
  topicCloud.addEventListener('focusin',()=>{topicFocused=true;syncTopicMotion()});
